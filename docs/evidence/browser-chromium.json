@@ -1,0 +1,190 @@
+{
+  "engine": "chromium",
+  "browser": "158.0.8127.88",
+  "checks": [
+    "Local-only onboarding, profile image, account and pet persisted via browser",
+    "Vaccine UI, private certificate, next schedule and refresh",
+    "Pet switch, isolated records and remembered selection",
+    "Room coordinates survive save and reload",
+    "Linked due date appears on its actual calendar day",
+    "Permission allowed, synchronized marker/list and persisted favorite (fixture POI)",
+    "Explicit regional lookup then POI search (fixture)",
+    "Denied location offers manual fallback",
+    "20 viewport/view combinations and 19 requested captures",
+    "30 SPA map creation/removal cycles, post-GC heap/listener samples",
+    "Cold desktop lab navigation at 150ms latency and 1.6 Mbit/s",
+    "Keyboard dialog focus and Escape return",
+    "50-character pet name fits a 360px viewport",
+    "No uncaught page exceptions or browser crashes on exercised paths"
+  ],
+  "a11y": {
+    "home": [],
+    "vaccineForm": [],
+    "ownerHome": [],
+    "room": [],
+    "settings": []
+  },
+  "errors": [],
+  "heap": [
+    {
+      "label": "before",
+      "Documents": 5,
+      "JSEventListeners": 19,
+      "Nodes": 1995,
+      "JSHeapUsedSize": 2176544
+    },
+    {
+      "label": "after 10",
+      "Documents": 3,
+      "JSEventListeners": 19,
+      "Nodes": 1293,
+      "JSHeapUsedSize": 3097252
+    },
+    {
+      "label": "after 20",
+      "Documents": 3,
+      "JSEventListeners": 19,
+      "Nodes": 1293,
+      "JSHeapUsedSize": 3117756
+    },
+    {
+      "label": "after 30",
+      "Documents": 3,
+      "JSEventListeners": 19,
+      "Nodes": 1293,
+      "JSHeapUsedSize": 3138844
+    }
+  ],
+  "screens": [
+    "desktop-01-landing",
+    "desktop-02-login",
+    "desktop-03-onboarding",
+    "desktop-09-vaccine-form",
+    "desktop-04-minihome",
+    "desktop-05-diary",
+    "desktop-06-albums",
+    "desktop-07-health",
+    "desktop-08-vaccinations",
+    "desktop-10-calendar",
+    "desktop-12-room-editor",
+    "desktop-13-settings",
+    "desktop-14-public-minihome",
+    "desktop-11-nearby-places",
+    "mobile-01-minihome",
+    "mobile-02-vaccinations",
+    "mobile-04-map",
+    "mobile-05-room-editor",
+    "mobile-03-vaccine-form"
+  ],
+  "layout": [
+    {
+      "viewport": "1280x800",
+      "view": "home",
+      "overflow": false
+    },
+    {
+      "viewport": "1280x800",
+      "view": "vaccine",
+      "overflow": false
+    },
+    {
+      "viewport": "1280x800",
+      "view": "room",
+      "overflow": false
+    },
+    {
+      "viewport": "1280x800",
+      "view": "places",
+      "overflow": false
+    },
+    {
+      "viewport": "1280x800",
+      "view": "settings",
+      "overflow": false
+    },
+    {
+      "viewport": "390x844",
+      "view": "home",
+      "overflow": false
+    },
+    {
+      "viewport": "390x844",
+      "view": "vaccine",
+      "overflow": false
+    },
+    {
+      "viewport": "390x844",
+      "view": "room",
+      "overflow": false
+    },
+    {
+      "viewport": "390x844",
+      "view": "places",
+      "overflow": false
+    },
+    {
+      "viewport": "390x844",
+      "view": "settings",
+      "overflow": false
+    },
+    {
+      "viewport": "360x800",
+      "view": "home",
+      "overflow": false
+    },
+    {
+      "viewport": "360x800",
+      "view": "vaccine",
+      "overflow": false
+    },
+    {
+      "viewport": "360x800",
+      "view": "room",
+      "overflow": false
+    },
+    {
+      "viewport": "360x800",
+      "view": "places",
+      "overflow": false
+    },
+    {
+      "viewport": "360x800",
+      "view": "settings",
+      "overflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "view": "home",
+      "overflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "view": "vaccine",
+      "overflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "view": "room",
+      "overflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "view": "places",
+      "overflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "view": "settings",
+      "overflow": false
+    }
+  ],
+  "timings": {
+    "navigationMs": 28.700000047683716,
+    "appTransfer": 44423,
+    "slowCold": {
+      "navigationMs": 1005.5,
+      "firstContentfulPaintMs": 1012
+    }
+  },
+  "tileCount": 15
+}

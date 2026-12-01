@@ -1,0 +1,136 @@
+{
+  "engine": "firefox",
+  "browser": "159.0",
+  "checks": [
+    "Local-only onboarding, profile image, account and pet persisted via browser",
+    "Vaccine UI, private certificate, next schedule and refresh",
+    "Pet switch, isolated records and remembered selection",
+    "Room coordinates survive save and reload",
+    "Linked due date appears on its actual calendar day",
+    "Permission allowed, synchronized marker/list and persisted favorite (fixture POI)",
+    "Explicit regional lookup then POI search (fixture)",
+    "Denied location offers manual fallback",
+    "20 viewport/view combinations",
+    "Keyboard dialog focus and Escape return",
+    "50-character pet name fits a 360px viewport",
+    "No uncaught page exceptions or browser crashes on exercised paths"
+  ],
+  "a11y": {
+    "home": [],
+    "vaccineForm": [],
+    "ownerHome": [],
+    "room": [],
+    "settings": []
+  },
+  "errors": [],
+  "heap": [],
+  "screens": [],
+  "layout": [
+    {
+      "viewport": "1280x800",
+      "view": "home",
+      "overflow": false
+    },
+    {
+      "viewport": "1280x800",
+      "view": "vaccine",
+      "overflow": false
+    },
+    {
+      "viewport": "1280x800",
+      "view": "room",
+      "overflow": false
+    },
+    {
+      "viewport": "1280x800",
+      "view": "places",
+      "overflow": false
+    },
+    {
+      "viewport": "1280x800",
+      "view": "settings",
+      "overflow": false
+    },
+    {
+      "viewport": "390x844",
+      "view": "home",
+      "overflow": false
+    },
+    {
+      "viewport": "390x844",
+      "view": "vaccine",
+      "overflow": false
+    },
+    {
+      "viewport": "390x844",
+      "view": "room",
+      "overflow": false
+    },
+    {
+      "viewport": "390x844",
+      "view": "places",
+      "overflow": false
+    },
+    {
+      "viewport": "390x844",
+      "view": "settings",
+      "overflow": false
+    },
+    {
+      "viewport": "360x800",
+      "view": "home",
+      "overflow": false
+    },
+    {
+      "viewport": "360x800",
+      "view": "vaccine",
+      "overflow": false
+    },
+    {
+      "viewport": "360x800",
+      "view": "room",
+      "overflow": false
+    },
+    {
+      "viewport": "360x800",
+      "view": "places",
+      "overflow": false
+    },
+    {
+      "viewport": "360x800",
+      "view": "settings",
+      "overflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "view": "home",
+      "overflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "view": "vaccine",
+      "overflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "view": "room",
+      "overflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "view": "places",
+      "overflow": false
+    },
+    {
+      "viewport": "1440x900",
+      "view": "settings",
+      "overflow": false
+    }
+  ],
+  "timings": {
+    "navigationMs": 41,
+    "firstContentfulPaintMs": 62,
+    "appTransfer": 44423
+  },
+  "tileCount": 15
+}

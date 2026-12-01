@@ -1,0 +1,16 @@
+Clean release verification, Pacific 2026-11-29. Node v26.13.0, win32 x64.
+Fresh npm ci dependencies; copied allow-listed source, migrations, tests and static source assets into the clean directory. Excluded data, .env, built output and original node_modules.
+npm run lint: exit 0; npm run typecheck: exit 0; npm test: 18 passed, 0 failed; npm run build: exit 0.
+PASS production /api/me returned anonymous, googleReady=false, localTrial=false.
+PASS blank persistent PostgreSQL database: six personal tables empty, migration versions 1, 2, 3.
+PASS HTTP 200 / (text/html; charset=utf-8).
+PASS HTTP 200 /demo/home (text/html; charset=utf-8).
+PASS HTTP 200 /static/build/app.js (application/javascript; charset=utf-8).
+PASS HTTP 200 /static/build/map.js (application/javascript; charset=utf-8).
+PASS HTTP 200 /static/build/icons.svg (image/svg+xml).
+PASS HTTP 200 /static/art/room.png (image/png).
+PASS production trial POST disabled (HTTP 404, no session cookie).
+PASS private pets API denied (HTTP 401) with private no-store.
+PASS Google setup missing: explicit retry/setup redirect, no simulated login.
+PASS pre-existing development trial session rejected by production after database promotion.
+Smoke test used local HTTP and an isolated database. Real Google authorization, production HTTPS and managed Supabase were not exercised.

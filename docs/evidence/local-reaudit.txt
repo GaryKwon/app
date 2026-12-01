@@ -1,0 +1,37 @@
+
+> petworld@1.0.0 test
+> node --test tests/integration.test.ts tests/durability.test.ts
+
+✔ on-disk application survives an independent Node process and cookie session restart (8278.6079ms)
+▶ PetWorld integration on isolated PostgreSQL
+  ✔ body boundaries, coordinate types and hosted upload feedback (69.4316ms)
+  ✔ auth boundaries, missing provider and expired callback (39.2469ms)
+  ✔ owner scoped pets and session refresh (42.6735ms)
+  ✔ date-only DST, user zones, leap day and kg (2.8847ms)
+  ✔ atomic vaccine, certificate and retry (132.5533ms)
+  ✔ edit, complete, reopen after deletion and cancel appointment (162.4633ms)
+  ✔ pet and account RLS read, insert, update and delete (52.3539ms)
+  ✔ album/photo create, invalid attachment rollback and private derivatives (87.2323ms)
+  ✔ diary, health, events, favorites and walks CRUD (342.8614ms)
+  ✔ isometric projection and pointer hit testing (0.9948ms)
+  ✔ room persistence, conflicts and coordinate bounds (54.842ms)
+  ✔ public allowlist, hidden certificates and instant privacy withdrawal (51.3032ms)
+  ✔ friend lifecycle, guestbook report, visit dedupe, block (175.8788ms)
+  ✔ map distance, validation, normalization, cache and manual lookup (2375.781ms)
+  ✔ 300 additional synthetic records, sorted and scoped in one bundle (64.5355ms)
+  ✔ second independent session for same owner, expiry and logout isolation (20.1215ms)
+DB engine [
+  {
+    version: 'PostgreSQL 19.0 (PGlite 0.6.1) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit'
+  }
+]
+  ✔ isolated export and cascade removal (75.6546ms)
+✔ PetWorld integration on isolated PostgreSQL (6599.1983ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8414.1089

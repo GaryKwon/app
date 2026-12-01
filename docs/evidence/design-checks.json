@@ -1,0 +1,482 @@
+[
+  {
+    "label": "login",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "privacy",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "terms",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "credits",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "onboarding",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "home",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "diary",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "albums",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "health",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "vaccine",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "calendar",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "places",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "room",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "walk",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "friends",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "settings",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "public-long",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "diary-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "photo-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "vaccine-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "schedule-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "walk-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "account-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "profile-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "confirm",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "weight-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "visit-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "medicine-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "dose-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "allergy-form",
+    "width": 1280,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "login",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "privacy",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "terms",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "credits",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "onboarding",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "home",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "diary",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "albums",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "health",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "vaccine",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "calendar",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "places",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "room",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "walk",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "friends",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "settings",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "public-long",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "diary-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "photo-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "vaccine-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "schedule-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "walk-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "account-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "profile-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "confirm",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "weight-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "visit-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "medicine-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "dose-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  },
+  {
+    "label": "allergy-form",
+    "width": 360,
+    "height": 800,
+    "overflow": false,
+    "saveVisible": true,
+    "violations": []
+  }
+]

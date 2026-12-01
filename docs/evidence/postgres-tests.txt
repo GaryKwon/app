@@ -1,0 +1,31 @@
+▶ PetWorld integration on isolated PostgreSQL
+  ✔ auth boundaries, missing provider and expired callback (30.218ms)
+  ✔ owner scoped pets and session refresh (46.9309ms)
+  ✔ date-only DST, user zones, leap day and kg (1.162ms)
+  ✔ atomic vaccine, certificate and retry (120.3049ms)
+  ✔ edit, complete, reopen after deletion and cancel appointment (74.7249ms)
+  ✔ pet and account RLS read, insert, update and delete (28.3327ms)
+  ✔ album/photo create, invalid attachment rollback and private derivatives (54.2064ms)
+  ✔ diary, health, events, favorites and walks CRUD (175.5963ms)
+  ✔ isometric projection and pointer hit testing (0.4377ms)
+  ✔ room persistence, conflicts and coordinate bounds (17.1601ms)
+  ✔ public allowlist, hidden certificates and instant privacy withdrawal (37.886ms)
+  ✔ friend lifecycle, guestbook report, visit dedupe, block (72.2897ms)
+  ✔ map distance, validation, normalization, cache and manual lookup (2362.1107ms)
+  ✔ 300 additional synthetic records, sorted and scoped in one bundle (27.0861ms)
+  ✔ second independent session for same owner, expiry and logout isolation (20.5327ms)
+  ✔ isolated export and cascade removal (55.0353ms)
+DB engine [
+  {
+    version: 'PostgreSQL 19.0 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit'
+  }
+]
+✔ PetWorld integration on isolated PostgreSQL (4027.0407ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5490.0505

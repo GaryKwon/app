@@ -1,0 +1,13 @@
+# Implementation decisions
+
+1. The follow-up clipboard PNG is the visual reference supplied in place of IMG_3015.jpeg. Its two-page teal binder, left portrait, rings, stacked tabs and isometric room informed the application. The original branded artwork is excluded from distribution. The original downloadable MD files were read without modification.
+2. Use one TypeScript server, a small browser bundle and PostgreSQL on both storage paths. PGlite runs on the server and persists to disk. A standard PostgreSQL/Supabase database uses the pg adapter. A hosted framework, Docker and a paid subscription are unnecessary for local operation.
+3. Use direct Google OIDC with PKCE instead of adding a second managed authentication layer. The server owns the session cookie. Local trials use newly created isolated accounts. Google and trial identities can never match. Production disables the trial route.
+4. Keep file storage under relational RLS in bytea columns. This avoids orphan blobs and a second remote write. Every image request is authorized, including public image retrieval after a privacy change. This delivery has no Supabase Storage buckets, time-limited signed URLs or Supabase Auth project dependency.
+5. The landing and read-only demo share the same mini-home layout. Demo dates are relative examples, photos have creator credits and no demo record is inserted into a real account.
+6. A friendship belongs to two guardian accounts. Each pet still controls its own visibility. Counting requires a signed-in non-owner visitor, one event per owner-local day. Anonymous visitors can view public pages and are not counted. The main profile panel uses pet facts; the public view shows actual visit totals.
+7. Use manually set date-only values and a user-selected IANA zone. Alerts are shown in-app when opened. A cancelled follow-up remains in history. Editing the source can create one new active follow-up.
+8. English micro-labels complement Korean interface text. Full English localization, per-pet search-engine indexing and iOS hardware certification remain outside the verified implementation.
+9. Personal deployment targets one application process. Multi-process production needs shared provider throttling, configured capacity and operational monitoring. Public map data is best-effort. Region defaults to Mapo-gu and location permission is requested only by a user action.
+10. Default to three authored room scenes and twelve reusable sprites. An 0–8 by 0–8 grid allows decorative overlap, sorted by depth and insertion order. Undo/redo is local to the open editor; one versioned commit persists the finished arrangement.
+

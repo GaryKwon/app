@@ -1,0 +1,1 @@
+PASS Node handler built for Vercel, static entry, 4 real PostgreSQL migrations, 3 MiB hosted uploads, no local trial, origin and ownership checks. OAuth fixture values were never sent to Google. Tested locally on Windows.

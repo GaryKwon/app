@@ -1,0 +1,48 @@
+{
+  "name": "petworld",
+  "version": "1.0.0",
+  "description": "A private, Korean-first pet journal with a miniature room.",
+  "scripts": {
+    "verify": "npm run lint && npm run typecheck && npm test && npm run build && npm run e2e && npm run workflows",
+    "start": "node --env-file-if-exists=.env src/server.ts",
+    "dev": "npm run build && npm start",
+    "build": "node scripts/build.mjs",
+    "build:vercel": "node scripts/vercel-build.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "eslint src client tests",
+    "test": "node --test tests/integration.test.ts tests/durability.test.ts",
+    "e2e": "node tests/browser.mjs",
+    "workflows": "node tests/workflows.mjs",
+    "design": "node tests/design.mjs"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.1",
+    "@fastify/cookie": "11.1.5",
+    "@fastify/rate-limit": "11.3.0",
+    "@fastify/static": "11.0.0",
+    "fastify": "5.12.8",
+    "leaflet": "1.9.4",
+    "lucide-static": "1.84.0",
+    "openid-client": "6.9.1",
+    "pg": "8.23.1",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@types/leaflet": "1.9.23",
+    "@types/node": "26.6.11",
+    "@types/pg": "8.23.1",
+    "esbuild": "0.28.2",
+    "eslint": "10.16.0",
+    "playwright": "1.65.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
+  },
+  "private": true,
+  "engines": {
+    "node": "^24.12.0"
+  }
+}
+

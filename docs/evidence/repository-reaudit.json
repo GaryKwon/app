@@ -1,0 +1,5645 @@
+{
+  "checked": "2026-11-30 (Pacific)",
+  "github": [
+    {
+      "type": "github",
+      "original": "obra/superpowers",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/obra/superpowers",
+      "http": 200,
+      "canonical": "obra/superpowers",
+      "revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "An agentic skills framework & software development methodology that works.",
+      "evidence": "https://github.com/obra/superpowers",
+      "activity_utc": "2026-11-03T22:17:07+00:00"
+    },
+    {
+      "type": "github",
+      "original": "mattpocock/skills",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/mattpocock/skills",
+      "http": 200,
+      "canonical": "mattpocock/skills",
+      "revision": "adadb05629fd2a12717e1db6b4aa698116b6c3c9",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "evidence": "https://github.com/mattpocock/skills",
+      "activity_utc": "2026-11-30T13:48:39+00:00"
+    },
+    {
+      "type": "github",
+      "original": "DietrichGebert/ponytail",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "http": 200,
+      "canonical": "DietrichGebert/ponytail",
+      "revision": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "evidence": "https://github.com/DietrichGebert/ponytail",
+      "activity_utc": "2026-11-22T02:31:58+00:00"
+    },
+    {
+      "type": "github",
+      "original": "cursor/plugins",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/cursor/plugins",
+      "http": 200,
+      "canonical": "cursor/plugins",
+      "revision": "b932e5ca192ab43193e0e5ce2244bd7a0403fdba",
+      "archived": false,
+      "branch": "main",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "description": "Cursor plugin specification and official plugins",
+      "evidence": "https://github.com/cursor/plugins",
+      "activity_utc": "2026-11-30T17:11:17+00:00"
+    },
+    {
+      "type": "github",
+      "original": "pingdotgg/t3code",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/pingdotgg/t3code",
+      "http": 200,
+      "canonical": "pingdotgg/t3code",
+      "revision": "d8b9253d14f965855b58b7ab20401e836a942f18",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "evidence": "https://github.com/pingdotgg/t3code",
+      "activity_utc": "2026-11-30T18:04:25+00:00"
+    },
+    {
+      "type": "github",
+      "original": "stablyai/orca",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/stablyai/orca",
+      "http": 200,
+      "canonical": "stablyai/orca",
+      "revision": "ba9d127cfc801a823913b3234ab7964afee75ca5",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "evidence": "https://github.com/stablyai/orca",
+      "activity_utc": "2026-11-30T18:09:22+00:00"
+    },
+    {
+      "type": "github",
+      "original": "mdiri-ai/SoduWork",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "http": 200,
+      "canonical": "mdiri-ai/SoduWork",
+      "revision": "5e0f9cad9d2effa2a719157d071efdbf6d9978c2",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md",
+        "NOTICE.zh-CN.md"
+      ],
+      "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+      "evidence": "https://github.com/mdiri-ai/SoduWork",
+      "activity_utc": "2026-11-28T10:23:47+00:00"
+    },
+    {
+      "type": "github",
+      "original": "HKUDS/CLI-Anything",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "http": 200,
+      "canonical": "HKUDS/CLI-Anything",
+      "revision": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "evidence": "https://github.com/HKUDS/CLI-Anything",
+      "activity_utc": "2026-09-22T02:00:17+00:00"
+    },
+    {
+      "type": "github",
+      "original": "openclaw/openclaw",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/openclaw/openclaw",
+      "http": 200,
+      "canonical": "openclaw/openclaw",
+      "revision": "60c12b831af1ae2d5768e957dc4c390af026c43b",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "evidence": "https://github.com/openclaw/openclaw",
+      "activity_utc": "2026-11-30T18:17:36+00:00"
+    },
+    {
+      "type": "github",
+      "original": "Ebony-Vinyl/dsh-our-free-model",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "http": 200,
+      "canonical": "Ebony-Vinyl/dsh-our-free-model",
+      "revision": "2a4581aa039a5786322dd682a82184bb565f5679",
+      "archived": false,
+      "branch": "main",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among t",
+      "evidence": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "activity_utc": "2026-11-27T18:24:26+00:00"
+    },
+    {
+      "type": "github",
+      "original": "google-labs-code/stitch-skills",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "http": 200,
+      "canonical": "google-labs-code/stitch-skills",
+      "revision": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "evidence": "https://github.com/google-labs-code/stitch-skills",
+      "activity_utc": "2026-11-29T09:58:27+00:00"
+    },
+    {
+      "type": "github",
+      "original": "cathrynlavery/diagram-design",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "http": 200,
+      "canonical": "cathrynlavery/diagram-design",
+      "revision": "795eec47fd376e5dda0b9e056a49520060cd2f13",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "evidence": "https://github.com/cathrynlavery/diagram-design",
+      "activity_utc": "2026-11-26T19:48:56+00:00"
+    },
+    {
+      "type": "github",
+      "original": "nexu-io/html-anything",
+      "sources": [
+        "G",
+        "M"
+      ],
+      "url": "https://github.com/nexu-io/html-anything",
+      "http": 200,
+      "canonical": "nexu-io/openmotion",
+      "revision": "895ce6ba53627e11e3ecac4376ac0254051c3b8c",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ ",
+      "evidence": "https://github.com/nexu-io/openmotion",
+      "activity_utc": "2026-11-30T15:02:58+00:00"
+    },
+    {
+      "type": "github",
+      "original": "toeverything/AFFiNE",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/toeverything/AFFiNE",
+      "http": 200,
+      "canonical": "toeverything/AFFiNE",
+      "revision": "6ba9044458fb571d7bdf34ac05d5cdeac6c8aee4",
+      "archived": false,
+      "branch": "canary",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+      "evidence": "https://github.com/toeverything/AFFiNE",
+      "activity_utc": "2026-11-30T06:53:35+00:00"
+    },
+    {
+      "type": "github",
+      "original": "shinyobjectz/raea",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/shinyobjectz/raea",
+      "http": 200,
+      "canonical": "shinyobjectz/raea",
+      "revision": "c81b4e8c23d287acdb2c64a0c1a3dff7f67cdbbe",
+      "archived": false,
+      "branch": "main",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "evidence": "https://github.com/shinyobjectz/raea",
+      "activity_utc": "2026-11-30T15:50:06+00:00"
+    },
+    {
+      "type": "github",
+      "original": "debpalash/VoiceStudio",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "http": 200,
+      "canonical": "debpalash/VoiceStudio",
+      "revision": "f78adcdaf6ec06054d2b7adfe7a72561544a18e3",
+      "archived": false,
+      "branch": "main",
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "evidence": "https://github.com/debpalash/VoiceStudio",
+      "activity_utc": "2026-11-29T21:30:20+00:00"
+    },
+    {
+      "type": "github",
+      "original": "zhouxiaoka/autoclip",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "http": 200,
+      "canonical": "zhouxiaoka/autoclip",
+      "revision": "69eee129380b87821174283cf56f8545c6306e2e",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "evidence": "https://github.com/zhouxiaoka/autoclip",
+      "activity_utc": "2026-11-30T02:39:03+00:00"
+    },
+    {
+      "type": "github",
+      "original": "Minireel/HGhub",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/Minireel/HGhub",
+      "http": 200,
+      "canonical": "Minireel/HGhub",
+      "revision": "9a2585edd21ed6117625d97894290d6c6558f2b5",
+      "archived": false,
+      "branch": "main",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Plug-in media player",
+      "evidence": "https://github.com/Minireel/HGhub",
+      "activity_utc": "2026-11-28T03:29:25+00:00"
+    },
+    {
+      "type": "github",
+      "original": "nginx/nginx",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/nginx/nginx",
+      "http": 200,
+      "canonical": "nginx/nginx",
+      "revision": "e76b6746c92d8b1167f361977032d123f8f92393",
+      "archived": false,
+      "branch": "master",
+      "license": "BSD-2-Clause",
+      "license_name": "BSD 2-Clause \"Simplified\" License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The official NGINX Open Source repository.",
+      "evidence": "https://github.com/nginx/nginx",
+      "activity_utc": "2026-10-20T20:02:35+00:00"
+    },
+    {
+      "type": "github",
+      "original": "firecrawl/firecrawl",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/firecrawl/firecrawl",
+      "http": 200,
+      "canonical": "firecrawl/firecrawl",
+      "revision": "1c3cd56a2b7757ec85b49598ec3ebae3f7db400e",
+      "archived": false,
+      "branch": "main",
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "evidence": "https://github.com/firecrawl/firecrawl",
+      "activity_utc": "2026-11-30T15:33:05+00:00"
+    },
+    {
+      "type": "github",
+      "original": "xerj-org/xerj",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/xerj-org/xerj",
+      "http": 200,
+      "canonical": "xerj-org/xerj",
+      "revision": "95751de916636b00ea0ef36fd3658da82c8820f5",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Co",
+      "evidence": "https://github.com/xerj-org/xerj",
+      "activity_utc": "2026-11-29T03:50:08+00:00"
+    },
+    {
+      "type": "github",
+      "original": "Tracer-Cloud/opensre",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "http": 200,
+      "canonical": "Tracer-Cloud/opensre",
+      "revision": "804081b3dd58c423b07299e0cf43d6f6096f53fb",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The open-source agent for CI/CD reliability.",
+      "evidence": "https://github.com/Tracer-Cloud/opensre",
+      "activity_utc": "2026-11-30T17:56:34+00:00"
+    },
+    {
+      "type": "github",
+      "original": "public-apis/public-apis",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/public-apis/public-apis",
+      "http": 200,
+      "canonical": "public-apis/public-apis",
+      "revision": "471427e76857d584a8e4ee5aaaa74105d4b6ca25",
+      "archived": false,
+      "branch": "master",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "A collective list of free APIs",
+      "evidence": "https://github.com/public-apis/public-apis",
+      "activity_utc": "2026-11-27T20:03:34+00:00"
+    },
+    {
+      "type": "github",
+      "original": "mvanhorn/last30days-skill",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "http": 200,
+      "canonical": "mvanhorn/last30days-skill",
+      "revision": "28fc8d4f40f8a9b53278e562075b78fe333ee417",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "evidence": "https://github.com/mvanhorn/last30days-skill",
+      "activity_utc": "2026-11-30T17:26:08+00:00"
+    },
+    {
+      "type": "github",
+      "original": "anefzaoui/misterdownloadmanager",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "http": 200,
+      "canonical": "anefzaoui/misterdownloadmanager",
+      "revision": "051b41e6cca284efd5a65b676dec3f537a908a50",
+      "archived": false,
+      "branch": "main",
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "evidence": "https://github.com/anefzaoui/misterdownloadmanager",
+      "activity_utc": "2026-11-30T10:38:47+00:00"
+    },
+    {
+      "type": "github",
+      "original": "XiaoYouChR/Ghost-Downloader-3",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "http": 200,
+      "canonical": "XiaoYouChR/Ghost-Downloader-3",
+      "revision": "e7455ef32655c11a7baa5b4990b5bba7cbe83de2",
+      "archived": false,
+      "branch": "main",
+      "license": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "evidence": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "activity_utc": "2026-11-30T12:13:12+00:00"
+    },
+    {
+      "type": "github",
+      "original": "jingyaogong/minimind",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/jingyaogong/minimind",
+      "http": 200,
+      "canonical": "jingyaogong/minimind",
+      "revision": "96de8920ad12d888fb5c1c8ab4a42065f4c2ed98",
+      "archived": false,
+      "branch": "master",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "evidence": "https://github.com/jingyaogong/minimind",
+      "activity_utc": "2026-11-26T08:33:13+00:00"
+    },
+    {
+      "type": "github",
+      "original": "openvinotoolkit/openvino",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "http": 200,
+      "canonical": "openvinotoolkit/openvino",
+      "revision": "d5dc28716a636d5c01fdf6d3e834724905282367",
+      "archived": false,
+      "branch": "master",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "evidence": "https://github.com/openvinotoolkit/openvino",
+      "activity_utc": "2026-11-30T14:58:00+00:00"
+    },
+    {
+      "type": "github",
+      "original": "alesha-pro/llm.asm",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "http": 200,
+      "canonical": "alesha-pro/llm.asm",
+      "revision": "564d93128f29e2c2d816a94c6985202bbbf12a9c",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "evidence": "https://github.com/alesha-pro/llm.asm",
+      "activity_utc": "2026-11-27T06:52:11+00:00"
+    },
+    {
+      "type": "github",
+      "original": "elementalsouls/Claude-BugHunter",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "http": 200,
+      "canonical": "elementalsouls/Claude-BugHunter",
+      "revision": "08e7a233aef636d778555076f339270dd8f86928",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "evidence": "https://github.com/elementalsouls/Claude-BugHunter",
+      "activity_utc": "2026-11-30T04:30:50+00:00"
+    },
+    {
+      "type": "github",
+      "original": "BaaRai/ARTEX",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/BaaRai/ARTEX",
+      "http": 200,
+      "canonical": "BaaRai/ARTEX",
+      "revision": "16d3a3f59d3912e49e3f1a08498ea0c6895d5e03",
+      "archived": false,
+      "branch": "main",
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "evidence": "https://github.com/BaaRai/ARTEX",
+      "activity_utc": "2026-11-29T12:38:32+00:00"
+    },
+    {
+      "type": "github",
+      "original": "morluto/rea",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/morluto/rea",
+      "http": 200,
+      "canonical": "morluto/rea",
+      "revision": "f9053a26ec6f84f24fc26248469497cc28eb05cc",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "evidence": "https://github.com/morluto/rea",
+      "activity_utc": "2026-11-30T17:55:31+00:00"
+    },
+    {
+      "type": "github",
+      "original": "erkamyaman/rust-anything",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "http": 200,
+      "canonical": "erkamyaman/rust-anything",
+      "revision": "1cc3cd4f618cc0f07305d901122240732fce4098",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [],
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+      "evidence": "https://github.com/erkamyaman/rust-anything",
+      "activity_utc": "2026-11-30T15:36:36+00:00"
+    },
+    {
+      "type": "github",
+      "original": "storytold/craft-anything",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/storytold/craft-anything",
+      "http": 200,
+      "canonical": "storytold/craft-anything",
+      "revision": "d65920460f8dcdf1a55dee2ce9fcd7eed3a7df9e",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "NOTICE"
+      ],
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "evidence": "https://github.com/storytold/craft-anything",
+      "activity_utc": "2026-11-30T16:54:10+00:00"
+    },
+    {
+      "type": "github",
+      "original": "mjmirza/app-store-compliance",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "http": 200,
+      "canonical": "mjmirza/app-store-compliance",
+      "revision": "ea03f4bf8e21e78c9a2e554e7630a1ab3302fbfd",
+      "archived": false,
+      "branch": "main",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), an",
+      "evidence": "https://github.com/mjmirza/app-store-compliance",
+      "activity_utc": "2026-11-30T18:15:49+00:00"
+    },
+    {
+      "type": "github",
+      "original": "codecrafters-io/build-your-own-x",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "http": 200,
+      "canonical": "codecrafters-io/build-your-own-x",
+      "revision": "94e4be4102452119008fe47199f3cb915abe0c50",
+      "archived": false,
+      "branch": "master",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "evidence": "https://github.com/codecrafters-io/build-your-own-x",
+      "activity_utc": "2026-10-24T08:47:46+00:00"
+    },
+    {
+      "type": "github",
+      "original": "donnemartin/system-design-primer",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/donnemartin/system-design-primer",
+      "http": 200,
+      "canonical": "donnemartin/system-design-primer",
+      "revision": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+      "archived": false,
+      "branch": "master",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "evidence": "https://github.com/donnemartin/system-design-primer",
+      "activity_utc": "2026-03-20T01:52:18+00:00"
+    },
+    {
+      "type": "github",
+      "original": "sindresorhus/awesome",
+      "sources": [
+        "G",
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/sindresorhus/awesome",
+      "http": 200,
+      "canonical": "sindresorhus/awesome",
+      "revision": "bc98e517ddca672f55f9857d714fc3ea3c3540b2",
+      "archived": false,
+      "branch": "main",
+      "license": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "readme": true,
+      "license_files": [
+        "license"
+      ],
+      "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+      "evidence": "https://github.com/sindresorhus/awesome",
+      "activity_utc": "2026-09-02T02:10:42+00:00"
+    },
+    {
+      "type": "github",
+      "original": "freeCodeCamp/freeCodeCamp",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "http": 200,
+      "canonical": "freeCodeCamp/freeCodeCamp",
+      "revision": "eac0bb82d96419ee0e70129ee1d46d88c834f38e",
+      "archived": false,
+      "branch": "main",
+      "license": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "readme": true,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "evidence": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "activity_utc": "2026-11-30T15:28:15+00:00"
+    },
+    {
+      "type": "github",
+      "original": "EbookFoundation/free-programming-books",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "http": 200,
+      "canonical": "EbookFoundation/free-programming-books",
+      "revision": "6080ce86ad191d80d08f087e899024a399ea164e",
+      "archived": false,
+      "branch": "main",
+      "license": "CC-BY-4.0",
+      "license_name": "Creative Commons Attribution 4.0 International",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": ":books: Freely available programming books",
+      "evidence": "https://github.com/EbookFoundation/free-programming-books",
+      "activity_utc": "2026-11-30T16:26:14+00:00"
+    },
+    {
+      "type": "github",
+      "original": "nilbuild/developer-roadmap",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "http": 200,
+      "canonical": "nilbuild/developer-roadmap",
+      "revision": "0ba56de3e775d0951a3aab8532a2c6749eaab135",
+      "archived": false,
+      "branch": "master",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "license"
+      ],
+      "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "evidence": "https://github.com/nilbuild/developer-roadmap",
+      "activity_utc": "2026-11-30T16:17:42+00:00"
+    },
+    {
+      "type": "github",
+      "original": "jwasham/coding-interview-university",
+      "sources": [
+        "G"
+      ],
+      "url": "https://github.com/jwasham/coding-interview-university",
+      "http": 200,
+      "canonical": "jwasham/coding-interview-university",
+      "revision": "2399df2f688ba9fafe11c399cc067d7270921bb1",
+      "archived": false,
+      "branch": "main",
+      "license": "CC-BY-SA-4.0",
+      "license_name": "Creative Commons Attribution Share Alike 4.0 International",
+      "readme": true,
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "description": "A complete computer science study plan to become a software engineer.",
+      "evidence": "https://github.com/jwasham/coding-interview-university",
+      "activity_utc": "2026-11-07T15:58:33+00:00"
+    },
+    {
+      "type": "github",
+      "original": "vercel/next.js",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/vercel/next.js",
+      "http": 200,
+      "canonical": "vercel/next.js",
+      "revision": "67656e1ac04c9f4d1583da2d8d76c141c65e1f42",
+      "archived": false,
+      "branch": "canary",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "license.md"
+      ],
+      "description": "The React Framework",
+      "evidence": "https://github.com/vercel/next.js",
+      "activity_utc": "2026-11-30T17:34:25+00:00"
+    },
+    {
+      "type": "github",
+      "original": "supabase/supabase",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/supabase/supabase",
+      "http": 200,
+      "canonical": "supabase/supabase",
+      "revision": "a098c3be322b436b2b5fe1473370eebfcbe8b1f5",
+      "archived": false,
+      "branch": "master",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "evidence": "https://github.com/supabase/supabase",
+      "activity_utc": "2026-11-30T17:18:41+00:00"
+    },
+    {
+      "type": "github",
+      "original": "supabase/ssr",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/supabase/ssr",
+      "http": 200,
+      "canonical": "supabase/ssr",
+      "revision": "5064794a5c96c6460c015bd1543dfbc922ada9e4",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Supabase clients for use in server-side rendering frameworks.",
+      "evidence": "https://github.com/supabase/ssr",
+      "activity_utc": "2026-09-11T15:37:29+00:00"
+    },
+    {
+      "type": "github",
+      "original": "tailwindlabs/tailwindcss",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/tailwindlabs/tailwindcss",
+      "http": 200,
+      "canonical": "tailwindlabs/tailwindcss",
+      "revision": "f95406ebb8d9c53d377e0ebb5467c318704c93cf",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "A utility-first CSS framework for rapid UI development.",
+      "evidence": "https://github.com/tailwindlabs/tailwindcss",
+      "activity_utc": "2026-11-25T13:35:00+00:00"
+    },
+    {
+      "type": "github",
+      "original": "radix-ui/primitives",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/radix-ui/primitives",
+      "http": 200,
+      "canonical": "radix-ui/primitives",
+      "revision": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
+      "evidence": "https://github.com/radix-ui/primitives",
+      "activity_utc": "2026-10-14T19:06:36+00:00"
+    },
+    {
+      "type": "github",
+      "original": "shadcn-ui/ui",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/shadcn-ui/ui",
+      "http": 200,
+      "canonical": "shadcn-ui/ui",
+      "revision": "c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "evidence": "https://github.com/shadcn-ui/ui",
+      "activity_utc": "2026-11-30T12:42:40+00:00"
+    },
+    {
+      "type": "github",
+      "original": "lucide-icons/lucide",
+      "sources": [
+        "M",
+        "lucide-static"
+      ],
+      "url": "https://github.com/lucide-icons/lucide",
+      "http": 200,
+      "canonical": "lucide-icons/lucide",
+      "revision": "a05d1700c9aad259b076faa696107d303823bec5",
+      "archived": false,
+      "branch": "main",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. ",
+      "evidence": "https://github.com/lucide-icons/lucide",
+      "activity_utc": "2026-11-30T15:50:43+00:00"
+    },
+    {
+      "type": "github",
+      "original": "motiondivision/motion",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/motiondivision/motion",
+      "http": 200,
+      "canonical": "motiondivision/motion",
+      "revision": "6390e6d2ddde40128258aaa0499587505f008f1e",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "description": "A modern animation library for React and JavaScript",
+      "evidence": "https://github.com/motiondivision/motion",
+      "activity_utc": "2026-11-26T15:03:08+00:00"
+    },
+    {
+      "type": "github",
+      "original": "pixijs/pixijs",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/pixijs/pixijs",
+      "http": 200,
+      "canonical": "pixijs/pixijs",
+      "revision": "5e6694b9b23ba16d0449d3a7a2ff053d8ed9aaa5",
+      "archived": false,
+      "branch": "dev",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.",
+      "evidence": "https://github.com/pixijs/pixijs",
+      "activity_utc": "2026-11-30T11:14:14+00:00"
+    },
+    {
+      "type": "github",
+      "original": "konvajs/konva",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/konvajs/konva",
+      "http": 200,
+      "canonical": "konvajs/konva",
+      "revision": "05cff9c2ab0e9504d48e746b55e0c41a68909f18",
+      "archived": false,
+      "branch": "master",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.",
+      "evidence": "https://github.com/konvajs/konva",
+      "activity_utc": "2026-11-30T15:42:47+00:00"
+    },
+    {
+      "type": "github",
+      "original": "clauderic/dnd-kit",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/clauderic/dnd-kit",
+      "http": 200,
+      "canonical": "clauderic/dnd-kit",
+      "revision": "ccaf3d583903a5d0b68616310a24aec891ee0d69",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The modern toolkit for building drag and drop interfaces",
+      "evidence": "https://github.com/clauderic/dnd-kit",
+      "activity_utc": "2026-10-31T17:15:26+00:00"
+    },
+    {
+      "type": "github",
+      "original": "Leaflet/Leaflet",
+      "sources": [
+        "M",
+        "leaflet"
+      ],
+      "url": "https://github.com/Leaflet/Leaflet",
+      "http": 200,
+      "canonical": "Leaflet/Leaflet",
+      "revision": "2ffcca678c465334106089f31c8710292a158191",
+      "archived": false,
+      "branch": "main",
+      "license": "BSD-2-Clause",
+      "license_name": "BSD 2-Clause \"Simplified\" License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "🍃 number one JavaScript library for interactive maps 🇺🇦",
+      "evidence": "https://github.com/Leaflet/Leaflet",
+      "activity_utc": "2026-11-30T12:38:02+00:00"
+    },
+    {
+      "type": "github",
+      "original": "PaulLeCam/react-leaflet",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/PaulLeCam/react-leaflet",
+      "http": 200,
+      "canonical": "PaulLeCam/react-leaflet",
+      "revision": "374882f6b73bb741785968be6d81257767da366d",
+      "archived": false,
+      "branch": "master",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "description": "React components for Leaflet maps",
+      "evidence": "https://github.com/PaulLeCam/react-leaflet",
+      "activity_utc": "2025-06-21T21:32:48+00:00"
+    },
+    {
+      "type": "github",
+      "original": "drolbr/Overpass-API",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/drolbr/Overpass-API",
+      "http": 200,
+      "canonical": "drolbr/Overpass-API",
+      "revision": "a0db4f392f744d5e1304331edbf542ef6d6ce2fa",
+      "archived": false,
+      "branch": "master",
+      "license": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "readme": true,
+      "license_files": [
+        "COPYING"
+      ],
+      "description": "A database engine to query the OpenStreetMap data.",
+      "evidence": "https://github.com/drolbr/Overpass-API",
+      "activity_utc": "2024-03-20T21:57:12+00:00"
+    },
+    {
+      "type": "github",
+      "original": "maplibre/maplibre-gl-js",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/maplibre/maplibre-gl-js",
+      "http": 200,
+      "canonical": "maplibre/maplibre-gl-js",
+      "revision": "5ba11ddc1758078a1d75004a85f9bacd92d3041e",
+      "archived": false,
+      "branch": "main",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "description": "MapLibre GL JS - Interactive vector tile maps in the browser",
+      "evidence": "https://github.com/maplibre/maplibre-gl-js",
+      "activity_utc": "2026-11-30T08:45:37+00:00"
+    },
+    {
+      "type": "github",
+      "original": "react-hook-form/react-hook-form",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/react-hook-form/react-hook-form",
+      "http": 200,
+      "canonical": "react-hook-form/react-hook-form",
+      "revision": "170a9e75bd4deb44d4c90ba7e196628ba95148d1",
+      "archived": false,
+      "branch": "master",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "📋 React Hooks for form state management and validation (Web + React Native)",
+      "evidence": "https://github.com/react-hook-form/react-hook-form",
+      "activity_utc": "2026-11-28T10:31:25+00:00"
+    },
+    {
+      "type": "github",
+      "original": "colinhacks/zod",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/colinhacks/zod",
+      "http": 200,
+      "canonical": "colinhacks/zod",
+      "revision": "d40c329910436e528d3c26cb1b9179e05abebf05",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "TypeScript-first schema validation with static type inference",
+      "evidence": "https://github.com/colinhacks/zod",
+      "activity_utc": "2026-11-22T20:47:41+00:00"
+    },
+    {
+      "type": "github",
+      "original": "TanStack/query",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/TanStack/query",
+      "http": 200,
+      "canonical": "TanStack/query",
+      "revision": "e7916a9e2eb695531fe3aa7bc9983e3bc734889a",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
+      "evidence": "https://github.com/TanStack/query",
+      "activity_utc": "2026-11-27T21:01:42+00:00"
+    },
+    {
+      "type": "github",
+      "original": "date-fns/date-fns",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/date-fns/date-fns",
+      "http": 200,
+      "canonical": "date-fns/date-fns",
+      "revision": "a9739fb3e5384a810e90d7376446f6d84ecc5029",
+      "archived": false,
+      "branch": "main",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "description": "⏳ Modern JavaScript date utility library ⌛️",
+      "evidence": "https://github.com/date-fns/date-fns",
+      "activity_utc": "2026-10-23T19:54:55+00:00"
+    },
+    {
+      "type": "github",
+      "original": "formatjs/formatjs",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/formatjs/formatjs",
+      "http": 200,
+      "canonical": "formatjs/formatjs",
+      "revision": "3019b3a39cddc6d8b775966a1ec846ff1df6240d",
+      "archived": false,
+      "branch": "main",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "description": "The monorepo home to all of the FormatJS related libraries, most notably react-intl.",
+      "evidence": "https://github.com/formatjs/formatjs",
+      "activity_utc": "2026-11-30T14:20:42+00:00"
+    },
+    {
+      "type": "github",
+      "original": "fullcalendar/fullcalendar",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/fullcalendar/fullcalendar",
+      "http": 200,
+      "canonical": "fullcalendar/fullcalendar",
+      "revision": "4c1aa07702f76cea681aa4d3849f0c45c20ea124",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "description": "Full-sized drag & drop event calendar in JavaScript",
+      "evidence": "https://github.com/fullcalendar/fullcalendar",
+      "activity_utc": "2026-11-12T18:53:24+00:00"
+    },
+    {
+      "type": "github",
+      "original": "recharts/recharts",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/recharts/recharts",
+      "http": 200,
+      "canonical": "recharts/recharts",
+      "revision": "f5b432f996e3857d01ac7f4db053728cedfd0569",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Redefined chart library built with React and D3",
+      "evidence": "https://github.com/recharts/recharts",
+      "activity_utc": "2026-11-30T16:51:00+00:00"
+    },
+    {
+      "type": "github",
+      "original": "Donaldcwl/browser-image-compression",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/Donaldcwl/browser-image-compression",
+      "http": 200,
+      "canonical": "Donaldcwl/browser-image-compression",
+      "revision": "d933bc8e483a9853ed2b57338e035e8c45e40dc7",
+      "archived": false,
+      "branch": "master",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Image compression in web browser",
+      "evidence": "https://github.com/Donaldcwl/browser-image-compression",
+      "activity_utc": "2023-03-06T13:50:53+00:00"
+    },
+    {
+      "type": "github",
+      "original": "lovell/sharp",
+      "sources": [
+        "M",
+        "sharp"
+      ],
+      "url": "https://github.com/lovell/sharp",
+      "http": 200,
+      "canonical": "lovell/sharp",
+      "revision": "7fc8ce09e7ec0f57555ab6dec4f47a0a85a4dea7",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF images. Uses the libvips library.",
+      "evidence": "https://github.com/lovell/sharp",
+      "activity_utc": "2026-11-28T17:49:27+00:00"
+    },
+    {
+      "type": "github",
+      "original": "transloadit/uppy",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/transloadit/uppy",
+      "http": 200,
+      "canonical": "transloadit/uppy",
+      "revision": "accc134805b8212dfc888fecb09889ce573d8806",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The next open source file uploader for web browsers :dog: ",
+      "evidence": "https://github.com/transloadit/uppy",
+      "activity_utc": "2026-11-30T16:22:02+00:00"
+    },
+    {
+      "type": "github",
+      "original": "dimsemenov/PhotoSwipe",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/dimsemenov/PhotoSwipe",
+      "http": 200,
+      "canonical": "dimsemenov/PhotoSwipe",
+      "revision": "cd41cb587a460634e4cae53134f3d01d06e284a6",
+      "archived": false,
+      "branch": "master",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "JavaScript image gallery for mobile and desktop, modular, framework independent",
+      "evidence": "https://github.com/dimsemenov/PhotoSwipe",
+      "activity_utc": "2025-12-04T07:31:42+00:00"
+    },
+    {
+      "type": "github",
+      "original": "naptha/tesseract.js",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/naptha/tesseract.js",
+      "http": 200,
+      "canonical": "naptha/tesseract.js",
+      "revision": "a1ca80d9e31c34512d0ded75ff8821ddcf3f2f91",
+      "archived": false,
+      "branch": "master",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "description": "Pure Javascript OCR for more than 100 Languages 📖🎉🖥",
+      "evidence": "https://github.com/naptha/tesseract.js",
+      "activity_utc": "2026-05-17T01:37:38+00:00"
+    },
+    {
+      "type": "github",
+      "original": "microsoft/playwright",
+      "sources": [
+        "M",
+        "playwright"
+      ],
+      "url": "https://github.com/microsoft/playwright",
+      "http": 200,
+      "canonical": "microsoft/playwright",
+      "revision": "84c4929193d424ed903e89a23e94af89890142ab",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+      "evidence": "https://github.com/microsoft/playwright",
+      "activity_utc": "2026-11-30T18:06:27+00:00"
+    },
+    {
+      "type": "github",
+      "original": "vitest-dev/vitest",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/vitest-dev/vitest",
+      "http": 200,
+      "canonical": "vitest-dev/vitest",
+      "revision": "1f950e463a3c3bbec6670917603f43e345c5c761",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Next generation testing framework powered by Vite.",
+      "evidence": "https://github.com/vitest-dev/vitest",
+      "activity_utc": "2026-11-30T17:58:30+00:00"
+    },
+    {
+      "type": "github",
+      "original": "testing-library/react-testing-library",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/testing-library/react-testing-library",
+      "http": 200,
+      "canonical": "testing-library/react-testing-library",
+      "revision": "20ce75f2907ca0e5c5a8ae595c0e9a4e368c7800",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "🐐 Simple and complete React DOM testing utilities that encourage good testing practices.",
+      "evidence": "https://github.com/testing-library/react-testing-library",
+      "activity_utc": "2026-08-27T17:37:45+00:00"
+    },
+    {
+      "type": "github",
+      "original": "dequelabs/axe-core",
+      "sources": [
+        "M",
+        "supplemental"
+      ],
+      "url": "https://github.com/dequelabs/axe-core",
+      "http": 200,
+      "canonical": "dequelabs/axe-core",
+      "revision": "32d9bd503128d4b52d818ca89140c1debe5d70d5",
+      "archived": false,
+      "branch": "develop",
+      "license": "MPL-2.0",
+      "license_name": "Mozilla Public License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Accessibility engine for automated Web UI testing",
+      "evidence": "https://github.com/dequelabs/axe-core",
+      "activity_utc": "2026-11-23T18:13:33+00:00"
+    },
+    {
+      "type": "github",
+      "original": "theory/pgtap",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/theory/pgtap",
+      "http": 200,
+      "canonical": "theory/pgtap",
+      "revision": "21ceed193bf370892d530c5115680839ee322851",
+      "archived": false,
+      "branch": "main",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "description": "PostgreSQL Unit Testing Suite",
+      "evidence": "https://github.com/theory/pgtap",
+      "activity_utc": "2026-09-27T18:32:38+00:00"
+    },
+    {
+      "type": "github",
+      "original": "gitleaks/gitleaks",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/gitleaks/gitleaks",
+      "http": 200,
+      "canonical": "gitleaks/gitleaks",
+      "revision": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+      "archived": false,
+      "branch": "master",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Find secrets with Gitleaks 🔑",
+      "evidence": "https://github.com/gitleaks/gitleaks",
+      "activity_utc": "2026-09-23T04:13:59+00:00"
+    },
+    {
+      "type": "github",
+      "original": "ossf/scorecard",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/ossf/scorecard",
+      "http": 200,
+      "canonical": "ossf/scorecard",
+      "revision": "4c48271472229429091d1e65621856a377c13982",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "OpenSSF Scorecard - Security health metrics for Open Source",
+      "evidence": "https://github.com/ossf/scorecard",
+      "activity_utc": "2026-11-27T23:06:35+00:00"
+    },
+    {
+      "type": "github",
+      "original": "google/osv-scanner",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/google/osv-scanner",
+      "http": 200,
+      "canonical": "google/osv-scanner",
+      "revision": "788080c04e5f35e939d485bc5d48aeee7c9b7748",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "evidence": "https://github.com/google/osv-scanner",
+      "activity_utc": "2026-11-30T17:40:55+00:00"
+    },
+    {
+      "type": "github",
+      "original": "serwist/serwist",
+      "sources": [
+        "M"
+      ],
+      "url": "https://github.com/serwist/serwist",
+      "http": 200,
+      "canonical": "serwist/serwist",
+      "revision": "e38875b7ebf06d74c6c81cb302bec10e0bce9971",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "A Swiss Army knife for service workers.",
+      "evidence": "https://github.com/serwist/serwist",
+      "activity_utc": "2026-11-24T23:59:12+00:00"
+    },
+    {
+      "type": "github",
+      "original": "Dammyjay93/interface-design",
+      "sources": [
+        "A",
+        "supplemental"
+      ],
+      "url": "https://github.com/Dammyjay93/interface-design",
+      "http": 200,
+      "canonical": "Dammyjay93/interface-design",
+      "revision": "2f9be3206855bcb2d1d0af262c8bae25cba6658d",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
+      "evidence": "https://github.com/Dammyjay93/interface-design",
+      "activity_utc": "2026-06-20T11:32:44+00:00"
+    },
+    {
+      "type": "github",
+      "original": "nutlope/hallmark",
+      "sources": [
+        "A",
+        "supplemental"
+      ],
+      "url": "https://github.com/nutlope/hallmark",
+      "http": 200,
+      "canonical": "Nutlope/hallmark",
+      "revision": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "evidence": "https://github.com/nutlope/hallmark",
+      "activity_utc": "2026-11-11T11:56:04+00:00"
+    },
+    {
+      "type": "github",
+      "original": "jwliles/better-typography",
+      "sources": [
+        "A",
+        "supplemental"
+      ],
+      "url": "https://github.com/jwliles/better-typography",
+      "http": 200,
+      "canonical": "jwliles/better-typography",
+      "revision": "a11d7578acaa034a041afff517d5b4ed61e205ef",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The official Espanso's package repository",
+      "evidence": "https://github.com/jwliles/better-typography",
+      "activity_error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "type": "github",
+      "original": "maxbogo/awesome-ai-tools-for-ui",
+      "sources": [
+        "A",
+        "supplemental"
+      ],
+      "url": "https://github.com/maxbogo/awesome-ai-tools-for-ui",
+      "http": 200,
+      "canonical": "maxbogo/awesome-ai-tools-for-ui",
+      "revision": "c16e509e4c089abaa5ea50ce8e8d38ac5a03edd2",
+      "archived": false,
+      "branch": "main",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "description": "Curated list of awesome AI tools to build beautiful UI/UX.",
+      "evidence": "https://github.com/maxbogo/awesome-ai-tools-for-ui",
+      "activity_utc": "2026-10-19T21:12:59+00:00"
+    },
+    {
+      "type": "github",
+      "original": "dominikmartn/hue",
+      "sources": [
+        "A (Hue website)",
+        "supplemental"
+      ],
+      "url": "https://github.com/dominikmartn/hue",
+      "http": 200,
+      "canonical": "dominikmartn/hue",
+      "revision": "6bdb9379166177db818a78f1e7a9688751600ecc",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "open-source skill that learns any brand and turns it into a complete design system. works on claude code and codex. install once, every UI your assistant builds matches your brand.",
+      "evidence": "https://github.com/dominikmartn/hue",
+      "activity_utc": "2026-11-10T05:43:51+00:00"
+    },
+    {
+      "original": "dequelabs/axe-core-npm",
+      "type": "github",
+      "url": "https://github.com/dequelabs/axe-core-npm",
+      "sources": [
+        "@axe-core/playwright"
+      ],
+      "http": 200,
+      "canonical": "dequelabs/axe-core-npm",
+      "revision": "ff3a772dac499478fb0c312c8dbeaceb3dd31562",
+      "archived": false,
+      "branch": "develop",
+      "license": "MPL-2.0",
+      "license_name": "Mozilla Public License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "",
+      "evidence": "https://github.com/dequelabs/axe-core-npm",
+      "activity_utc": "2026-11-19T13:44:58+00:00"
+    },
+    {
+      "original": "electric-sql/pglite",
+      "type": "github",
+      "url": "https://github.com/electric-sql/pglite",
+      "sources": [
+        "@electric-sql/pglite"
+      ],
+      "http": 200,
+      "canonical": "electric-sql/pglite",
+      "revision": "c6f5a897dec4db5b123f3870e4d9cf53ab021690",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Embeddable Postgres with real-time, reactive bindings.",
+      "evidence": "https://github.com/electric-sql/pglite",
+      "activity_utc": "2026-11-27T15:58:52+00:00"
+    },
+    {
+      "original": "fastify/fastify-cookie",
+      "type": "github",
+      "url": "https://github.com/fastify/fastify-cookie",
+      "sources": [
+        "@fastify/cookie"
+      ],
+      "http": 200,
+      "canonical": "fastify/fastify-cookie",
+      "revision": "388b0d4e37a4341513ef0eee70526d6aa4ef89c3",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "A Fastify plugin to add cookies support",
+      "evidence": "https://github.com/fastify/fastify-cookie",
+      "activity_utc": "2026-10-29T11:42:22+00:00"
+    },
+    {
+      "original": "fastify/fastify-rate-limit",
+      "type": "github",
+      "url": "https://github.com/fastify/fastify-rate-limit",
+      "sources": [
+        "@fastify/rate-limit"
+      ],
+      "http": 200,
+      "canonical": "fastify/fastify-rate-limit",
+      "revision": "a84e6f54af8ada3d2c9d933d8a3946d29357e17e",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "A low overhead rate limiter for your routes",
+      "evidence": "https://github.com/fastify/fastify-rate-limit",
+      "activity_utc": "2026-11-30T07:52:24+00:00"
+    },
+    {
+      "original": "fastify/fastify-static",
+      "type": "github",
+      "url": "https://github.com/fastify/fastify-static",
+      "sources": [
+        "@fastify/static"
+      ],
+      "http": 200,
+      "canonical": "fastify/fastify-static",
+      "revision": "c1e0541c3c124369e7b73b548bd9abfd325a69db",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Plugin for serving static files as fast as possible",
+      "evidence": "https://github.com/fastify/fastify-static",
+      "activity_utc": "2026-11-26T11:05:27+00:00"
+    },
+    {
+      "original": "DefinitelyTyped/DefinitelyTyped",
+      "type": "github",
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+      "sources": [
+        "@types/pg"
+      ],
+      "http": 200,
+      "canonical": "DefinitelyTyped/DefinitelyTyped",
+      "revision": "9b06ed7f0e7353db5b851944e56ce2c3dfeb3ce8",
+      "archived": false,
+      "branch": "master",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The repository for high quality TypeScript type definitions.",
+      "evidence": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+      "activity_utc": "2026-11-30T13:15:47+00:00"
+    },
+    {
+      "original": "evanw/esbuild",
+      "type": "github",
+      "url": "https://github.com/evanw/esbuild",
+      "sources": [
+        "esbuild"
+      ],
+      "http": 200,
+      "canonical": "evanw/esbuild",
+      "revision": "f6058f8364fe7ab91ca57a83e02577ed74c9cae4",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "description": "An extremely fast bundler for the web",
+      "evidence": "https://github.com/evanw/esbuild",
+      "activity_utc": "2026-08-09T17:17:12+00:00"
+    },
+    {
+      "original": "eslint/eslint",
+      "type": "github",
+      "url": "https://github.com/eslint/eslint",
+      "sources": [
+        "eslint"
+      ],
+      "http": 200,
+      "canonical": "eslint/eslint",
+      "revision": "438aa9fd57d51f9b09c3d34ad5850c5b2d676329",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Find and fix problems in your JavaScript code.",
+      "evidence": "https://github.com/eslint/eslint",
+      "activity_utc": "2026-11-30T13:53:22+00:00"
+    },
+    {
+      "original": "fastify/fastify",
+      "type": "github",
+      "url": "https://github.com/fastify/fastify",
+      "sources": [
+        "fastify"
+      ],
+      "http": 200,
+      "canonical": "fastify/fastify",
+      "revision": "a319fa2dfcfa03452a555c621afb867634946b23",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Fast and low overhead web framework, for Node.js",
+      "evidence": "https://github.com/fastify/fastify",
+      "activity_utc": "2026-11-30T09:41:31+00:00"
+    },
+    {
+      "original": "panva/openid-client",
+      "type": "github",
+      "url": "https://github.com/panva/openid-client",
+      "sources": [
+        "openid-client"
+      ],
+      "http": 200,
+      "canonical": "panva/openid-client",
+      "revision": "7b4cefd10a175d2d44eadfc65f96967875941af8",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "description": "OAuth 2 / OpenID Connect Client API for JavaScript Runtimes",
+      "evidence": "https://github.com/panva/openid-client",
+      "activity_utc": "2026-11-30T18:01:04+00:00"
+    },
+    {
+      "original": "brianc/node-postgres",
+      "type": "github",
+      "url": "https://github.com/brianc/node-postgres",
+      "sources": [
+        "pg"
+      ],
+      "http": 200,
+      "canonical": "brianc/node-postgres",
+      "revision": "2a5850fb0db18f5e40a642bbb4a4743de412ab54",
+      "archived": false,
+      "branch": "master",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "PostgreSQL client for node.js.",
+      "evidence": "https://github.com/brianc/node-postgres",
+      "activity_utc": "2026-10-23T00:25:48+00:00"
+    },
+    {
+      "original": "microsoft/TypeScript",
+      "type": "github",
+      "url": "https://github.com/microsoft/TypeScript",
+      "sources": [
+        "typescript"
+      ],
+      "http": 200,
+      "canonical": "microsoft/TypeScript",
+      "revision": "c4c1873e1fcf41948c52e0b16090b815d065dbcd",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE.txt",
+        "NOTICE.txt"
+      ],
+      "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
+      "evidence": "https://github.com/microsoft/TypeScript",
+      "activity_utc": "2026-11-30T21:19:43+00:00"
+    },
+    {
+      "original": "typescript-eslint/typescript-eslint",
+      "type": "github",
+      "url": "https://github.com/typescript-eslint/typescript-eslint",
+      "sources": [
+        "typescript-eslint"
+      ],
+      "http": 200,
+      "canonical": "typescript-eslint/typescript-eslint",
+      "revision": "904973196321a8b480ae4da7414c7dfbd2dbc9ac",
+      "archived": false,
+      "branch": "main",
+      "license": "MIT",
+      "license_name": "MIT License",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": ":sparkles: Monorepo for all the tooling which enables ESLint to support TypeScript",
+      "evidence": "https://github.com/typescript-eslint/typescript-eslint",
+      "activity_utc": "2026-11-26T10:36:37+00:00"
+    },
+    {
+      "original": "Ilyassokhlal/companion-pet-health-tracker",
+      "type": "github",
+      "url": "https://github.com/Ilyassokhlal/companion-pet-health-tracker",
+      "sources": [
+        "supplemental"
+      ],
+      "http": 200,
+      "canonical": "Ilyassokhlal/companion-pet-health-tracker",
+      "revision": "7b0ca6a1078e47518c4307da494d3a6957e395de",
+      "archived": false,
+      "branch": "main",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Companion — an AI-powered pet health tracker. Log vaccinations, vet visits, medications and symptoms, then ask questions answered from a veterinary reference corpus and grounded in your pet's own records.",
+      "evidence": "https://github.com/Ilyassokhlal/companion-pet-health-tracker",
+      "activity_utc": "2026-10-15T06:31:10+00:00"
+    },
+    {
+      "original": "Anghios/robipet",
+      "type": "github",
+      "url": "https://github.com/Anghios/robipet",
+      "sources": [
+        "supplemental"
+      ],
+      "http": 200,
+      "canonical": "Anghios/robipet",
+      "revision": "64b7a9b378d4ae949e18bada7073bc11028f7156",
+      "archived": false,
+      "branch": "main",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Complete digital pet health portfolio",
+      "evidence": "https://github.com/Anghios/robipet",
+      "activity_utc": "2026-04-08T18:15:01+00:00"
+    },
+    {
+      "original": "nexu-io/openmotion",
+      "type": "github",
+      "url": "https://github.com/nexu-io/openmotion",
+      "sources": [
+        "supplemental"
+      ],
+      "http": 200,
+      "canonical": "nexu-io/openmotion",
+      "revision": "895ce6ba53627e11e3ecac4376ac0254051c3b8c",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ ",
+      "evidence": "https://github.com/nexu-io/openmotion",
+      "activity_utc": "2026-11-30T15:02:58+00:00"
+    },
+    {
+      "original": "vercel/vercel",
+      "type": "github",
+      "url": "https://github.com/vercel/vercel",
+      "sources": [
+        "Vercel tooling"
+      ],
+      "http": 200,
+      "canonical": "vercel/vercel",
+      "revision": "155eacfa16840e68ae54bc50ee72fc8e16733857",
+      "archived": false,
+      "branch": "main",
+      "license": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Develop. Preview. Ship.",
+      "evidence": "https://github.com/vercel/vercel",
+      "activity_utc": "2026-11-12T22:18:18+00:00"
+    },
+    {
+      "original": "vercel/vercel-plugin",
+      "type": "github",
+      "url": "https://github.com/vercel/vercel-plugin",
+      "sources": [
+        "Vercel tooling"
+      ],
+      "http": 200,
+      "canonical": "vercel/vercel-plugin",
+      "revision": "9798b09e4e008c91df8d5ece460fb664bb0f314f",
+      "archived": false,
+      "branch": "main",
+      "license": "NOASSERTION",
+      "license_name": "Other",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "description": "Comprehensive Vercel ecosystem plugin — relational knowledge graph, skills for every major product, specialized agents, and Vercel conventions. Turns any AI agent into a Vercel expert.",
+      "evidence": "https://github.com/vercel/vercel-plugin",
+      "activity_utc": "2026-11-30T21:20:47+00:00"
+    }
+  ],
+  "huggingface": [
+    {
+      "type": "spaces",
+      "original": "enzostvs/deepsite",
+      "sources": [
+        "H",
+        "M"
+      ],
+      "url": "https://huggingface.co/spaces/enzostvs/deepsite",
+      "http": 200,
+      "canonical": "enzostvs/deepsite",
+      "revision": "d4c8bedc29019597fa5dd25cd8a73e875f1ea8b9",
+      "activity_utc": "2026-02-06T12:47:43.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/enzostvs/deepsite"
+    },
+    {
+      "type": "datasets",
+      "original": "ccore/CCORE-Web-Designs",
+      "sources": [
+        "H",
+        "M"
+      ],
+      "url": "https://huggingface.co/datasets/ccore/CCORE-Web-Designs",
+      "http": 200,
+      "canonical": "ccore/CCORE-Web-Designs",
+      "revision": "e01ee3e294cc8ddaea56439f3798c41f70f54c2f",
+      "activity_utc": "2026-11-24T18:32:58.000Z",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/ccore/CCORE-Web-Designs"
+    },
+    {
+      "type": "datasets",
+      "original": "ccore/ThreeJS-3D-Scenes-v2",
+      "sources": [
+        "H",
+        "M"
+      ],
+      "url": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2",
+      "http": 200,
+      "canonical": "ccore/ThreeJS-3D-Scenes-v2",
+      "revision": "370b2cf95727666a3ac570f7fdb3f63f4552d382",
+      "activity_utc": "2026-11-17T22:47:16.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/ccore/ThreeJS-3D-Scenes-v2"
+    },
+    {
+      "type": "datasets",
+      "original": "liumindmind/Fable-Kawaii-3D-ThreeJS",
+      "sources": [
+        "H",
+        "M"
+      ],
+      "url": "https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS",
+      "http": 200,
+      "canonical": "liumindmind/Fable-Kawaii-3D-ThreeJS",
+      "revision": "c987ec7c917cc3df15b77bd53aad2d2c66f0fdfa",
+      "activity_utc": "2026-11-30T13:38:25.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS"
+    },
+    {
+      "type": "datasets",
+      "original": "fka/prompts.chat",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/fka/prompts.chat",
+      "http": 200,
+      "canonical": "fka/prompts.chat",
+      "revision": "bac07e1fb14ece2b309260a7cafbd22ec32b1921",
+      "activity_utc": "2026-11-30T03:15:29.000Z",
+      "license": "cc0-1.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/fka/prompts.chat"
+    },
+    {
+      "type": "spaces",
+      "original": "cfahlgren1/slack-moji",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/cfahlgren1/slack-moji",
+      "http": 200,
+      "canonical": "cfahlgren1/slack-moji",
+      "revision": "4ca3812389e6ac4729ab62f93315fee7036762cb",
+      "activity_utc": "2026-11-18T14:56:24.000Z",
+      "license": "cc-by-nc-4.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/cfahlgren1/slack-moji"
+    },
+    {
+      "type": "models",
+      "original": "black-forest-labs/FLUX.1-dev",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+      "http": 200,
+      "canonical": "black-forest-labs/FLUX.1-dev",
+      "revision": "45d95c497444bbaebe766e1528792fc9158c0c3a",
+      "activity_utc": "2026-11-19T14:41:01.000Z",
+      "license": "other",
+      "license_name": "flux-1-dev-non-commercial-license",
+      "readme": true,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "gated": "auto",
+      "evidence": "https://huggingface.co/api/models/black-forest-labs/FLUX.1-dev"
+    },
+    {
+      "type": "models",
+      "original": "MiniMaxAI/MiniMax-H3-Image",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
+      "http": 200,
+      "canonical": "MiniMaxAI/MiniMax-H3-Image",
+      "revision": "8ced60068623def5b74b4d10558117cb61d6482d",
+      "activity_utc": "2026-11-16T10:00:08.000Z",
+      "license": "other",
+      "license_name": "minimax-h3-image-community-license-agreement",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/MiniMaxAI/MiniMax-H3-Image"
+    },
+    {
+      "type": "models",
+      "original": "facebook/sam3",
+      "sources": [
+        "H",
+        "M"
+      ],
+      "url": "https://huggingface.co/facebook/sam3",
+      "http": 200,
+      "canonical": "facebook/sam3",
+      "revision": "3c879f39826c281e95690f02c7821c4de09afae7",
+      "activity_utc": "2025-11-20T22:05:08.000Z",
+      "license": "other",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": "manual",
+      "evidence": "https://huggingface.co/api/models/facebook/sam3"
+    },
+    {
+      "type": "models",
+      "original": "facebook/sam-3d-body-dinov3",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+      "http": 200,
+      "canonical": "facebook/sam-3d-body-dinov3",
+      "revision": "11aaa346c7204874a1cbafe3d39a979080b2c55a",
+      "activity_utc": "2025-12-10T18:45:19.000Z",
+      "license": "other",
+      "license_name": "sam-license",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": "manual",
+      "evidence": "https://huggingface.co/api/models/facebook/sam-3d-body-dinov3"
+    },
+    {
+      "type": "models",
+      "original": "apple/DepthPro2",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/apple/DepthPro2",
+      "http": 200,
+      "canonical": "apple/DepthPro2",
+      "revision": "b1c7c989d82feb6be85a1d09521e47de424afbfc",
+      "activity_utc": "2026-11-20T11:28:24.000Z",
+      "license": "other",
+      "license_name": "apple-amlr",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/apple/DepthPro2"
+    },
+    {
+      "type": "models",
+      "original": "apple/FastFrames-L",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/apple/FastFrames-L",
+      "http": 200,
+      "canonical": "apple/FastFrames-L",
+      "revision": "d18ec5f054bb03f6b8e561a63d52af3142b5b81d",
+      "activity_utc": "2026-11-20T02:22:20.000Z",
+      "license": "apple-amlr",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/apple/FastFrames-L"
+    },
+    {
+      "type": "models",
+      "original": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "http": 200,
+      "canonical": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "revision": "7c7f45c037d1f982820b76162576a1baee5155e4",
+      "activity_utc": "2026-11-30T17:42:40.000Z",
+      "license": "other",
+      "license_name": "nvidia-license",
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/nvidia/Nemotron-Labs-Image-30B-A3B"
+    },
+    {
+      "type": "models",
+      "original": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "http": 200,
+      "canonical": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "revision": "8c24b59ae1c5a1e7f7f211cbc184e2a3aa6ebd50",
+      "activity_utc": "2026-11-30T16:48:26.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/kandinskylab/Kandinsky-ImageSR-2.0"
+    },
+    {
+      "type": "models",
+      "original": "inclusionAI/Ming-Image-0.2-Design",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "http": 200,
+      "canonical": "inclusionAI/Ming-Image-0.2-Design",
+      "revision": "3538f4c311cf8f5256d631ddb7f47793f741aa2e",
+      "activity_utc": "2026-11-26T12:14:19.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/inclusionAI/Ming-Image-0.2-Design"
+    },
+    {
+      "type": "models",
+      "original": "llamaindex/OCRia-nano-1",
+      "sources": [
+        "H",
+        "M"
+      ],
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "http": 200,
+      "canonical": "llamaindex/OCRia-nano-1",
+      "revision": "e11dd1bc9fd346baaa8aa619f735341673ff6578",
+      "activity_utc": "2026-11-27T20:22:11.000Z",
+      "license": "other",
+      "license_name": "ocria-nano-1-license",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/llamaindex/OCRia-nano-1"
+    },
+    {
+      "type": "spaces",
+      "original": "selfit-camera/Omni-Image-Editor",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor",
+      "http": 200,
+      "canonical": "selfit-camera/Omni-Image-Editor",
+      "revision": "ea32ab0bd26722afa954a268e1df4345088a5c65",
+      "activity_utc": "2026-10-04T12:31:07.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/selfit-camera/Omni-Image-Editor"
+    },
+    {
+      "type": "spaces",
+      "original": "MiniMaxAI/minimax-h3-image",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+      "http": 200,
+      "canonical": "MiniMaxAI/minimax-h3-image",
+      "revision": "7a9f4b92063119dc65cfb4e0e4968b289d7cd285",
+      "activity_utc": "2026-11-10T08:42:18.000Z",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/MiniMaxAI/minimax-h3-image"
+    },
+    {
+      "type": "spaces",
+      "original": "waitinghere/Krea2T-Revamped",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
+      "http": 200,
+      "canonical": "waitinghere/Krea2T-Revamped",
+      "revision": "a83be449ad2778d2634771feb9c0b554db633fc6",
+      "activity_utc": "2026-11-27T05:42:18.000Z",
+      "license": "other",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/waitinghere/Krea2T-Revamped"
+    },
+    {
+      "type": "spaces",
+      "original": "xyzanonimous5/Qwen-Image-2.1-Studio",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/xyzanonimous5/Qwen-Image-2.1-Studio",
+      "http": 200,
+      "canonical": "xyzanonimous5/Qwen-Image-2.1-Studio",
+      "revision": "2f7e9ca48ef81850c41405a55297eec20bd02a10",
+      "activity_utc": "2026-11-26T05:13:47.000Z",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/xyzanonimous5/Qwen-Image-2.1-Studio"
+    },
+    {
+      "type": "spaces",
+      "original": "thejagstudio/Text-To-Pixel-Art",
+      "sources": [
+        "H",
+        "M"
+      ],
+      "url": "https://huggingface.co/spaces/thejagstudio/Text-To-Pixel-Art",
+      "http": 401,
+      "error": "Unauthorized"
+    },
+    {
+      "type": "spaces",
+      "original": "jbilcke-hf/ai-comic-factory",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/jbilcke-hf/ai-comic-factory",
+      "http": 200,
+      "canonical": "jbilcke-hf/ai-comic-factory",
+      "revision": "c5dc3c7dafeb593efa3b7c95431ee982965bb524",
+      "activity_utc": "2025-10-30T19:17:19.000Z",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/jbilcke-hf/ai-comic-factory"
+    },
+    {
+      "type": "spaces",
+      "original": "Kwai-Kolors/Kolors-Virtual-Try-On",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/Kwai-Kolors/Kolors-Virtual-Try-On",
+      "http": 200,
+      "canonical": "Kwai-Kolors/Kolors-Virtual-Try-On",
+      "revision": "595896743e289aaf0fabdaa112665b48b885c3e4",
+      "activity_utc": "2026-04-01T06:36:42.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/Kwai-Kolors/Kolors-Virtual-Try-On"
+    },
+    {
+      "type": "datasets",
+      "original": "Angais/pixel-art-atlas-1.4m",
+      "sources": [
+        "H",
+        "M"
+      ],
+      "url": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
+      "http": 200,
+      "canonical": "Angais/pixel-art-atlas-1.4m",
+      "revision": "bf78f8c8cbafa6d07718111a94d41e2dd79ddaa7",
+      "activity_utc": "2026-11-06T13:05:13.000Z",
+      "license": "cc0-1.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/Angais/pixel-art-atlas-1.4m"
+    },
+    {
+      "type": "spaces",
+      "original": "microsoft/TRELLIS.2",
+      "sources": [
+        "H",
+        "M"
+      ],
+      "url": "https://huggingface.co/spaces/microsoft/TRELLIS.2",
+      "http": 200,
+      "canonical": "microsoft/TRELLIS.2",
+      "revision": "ebf60b20fc5a4607f90a1c11c0aab0ceeda5429d",
+      "activity_utc": "2026-05-20T07:56:11.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/microsoft/TRELLIS.2"
+    },
+    {
+      "type": "datasets",
+      "original": "codepawl/cmu-mocap-glb",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/codepawl/cmu-mocap-glb",
+      "http": 200,
+      "canonical": "codepawl/cmu-mocap-glb",
+      "revision": "acfbd6e18d3f928a83767fa677de1b390f52291d",
+      "activity_utc": "2026-11-18T18:57:37.000Z",
+      "license": "other",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/codepawl/cmu-mocap-glb"
+    },
+    {
+      "type": "datasets",
+      "original": "bones-studio/seed",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/bones-studio/seed",
+      "http": 200,
+      "canonical": "bones-studio/seed",
+      "revision": "2f59b2077b9da34dd4e43618e705c7cb962c9a66",
+      "activity_utc": "2026-05-03T15:03:12.000Z",
+      "license": "other",
+      "license_name": "bones-seed-license",
+      "readme": true,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "gated": "auto",
+      "evidence": "https://huggingface.co/api/datasets/bones-studio/seed"
+    },
+    {
+      "type": "datasets",
+      "original": "nvidia/USDCraft-10K",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/nvidia/USDCraft-10K",
+      "http": 200,
+      "canonical": "nvidia/USDCraft-10K",
+      "revision": "d4abf76754be6d6def5b08f5a001afb1aee9a8e2",
+      "activity_utc": "2026-11-28T05:10:14.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/nvidia/USDCraft-10K"
+    },
+    {
+      "type": "datasets",
+      "original": "nvidia/simready-assets",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "http": 200,
+      "canonical": "nvidia/simready-assets",
+      "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+      "activity_utc": "2026-11-19T22:07:42.000Z",
+      "license": "cc-by-4.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/nvidia/simready-assets"
+    },
+    {
+      "type": "datasets",
+      "original": "nvidia/PhysicalAI-Autonomous-Vehicles",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles",
+      "http": 200,
+      "canonical": "nvidia/PhysicalAI-Autonomous-Vehicles",
+      "revision": "14ed7a77897edafb113dc86fde8b8173ae7fb028",
+      "activity_utc": "2026-11-13T22:50:46.000Z",
+      "license": "other",
+      "license_name": "nvidia-av-dataset",
+      "readme": true,
+      "license_files": [
+        "LICENSE.pdf"
+      ],
+      "gated": "auto",
+      "evidence": "https://huggingface.co/api/datasets/nvidia/PhysicalAI-Autonomous-Vehicles"
+    },
+    {
+      "type": "datasets",
+      "original": "nvidia/PhysicalAI-Human-1M-100K",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K",
+      "http": 200,
+      "canonical": "nvidia/PhysicalAI-Human-1M-100K",
+      "revision": "7e312e654818d1e0d3ebec3b78e50ee833b429f8",
+      "activity_utc": "2026-11-07T01:51:33.000Z",
+      "license": "cc-by-4.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/nvidia/PhysicalAI-Human-1M-100K"
+    },
+    {
+      "type": "datasets",
+      "original": "xlangai/RoboWild",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/xlangai/RoboWild",
+      "http": 200,
+      "canonical": "xlangai/RoboWild",
+      "revision": "40a24c8f22fe567da47de49a8cddba7c51ae5560",
+      "activity_utc": "2026-11-22T16:53:03.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/xlangai/RoboWild"
+    },
+    {
+      "type": "datasets",
+      "original": "yurun-chen/EgoUseBench",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/yurun-chen/EgoUseBench",
+      "http": 200,
+      "canonical": "yurun-chen/EgoUseBench",
+      "revision": "8833c9a9867b14836400f8e073678cc2d3265674",
+      "activity_utc": "2026-11-26T07:06:18.000Z",
+      "license": "other",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/yurun-chen/EgoUseBench"
+    },
+    {
+      "type": "models",
+      "original": "Lightricks/LTX-2.5",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "http": 200,
+      "canonical": "Lightricks/LTX-2.5",
+      "revision": "69ecadd4932572caf956135d41cbcdbd697aa442",
+      "activity_utc": "2026-11-26T10:57:37.000Z",
+      "license": "other",
+      "license_name": "ltx-2.x-community-license-agreement",
+      "readme": true,
+      "license_files": [],
+      "gated": "auto",
+      "evidence": "https://huggingface.co/api/models/Lightricks/LTX-2.5"
+    },
+    {
+      "type": "models",
+      "original": "sand-ai/MAGI-2-preview",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+      "http": 200,
+      "canonical": "sand-ai/MAGI-2-preview",
+      "revision": "2dea51b64db47ee5b4402d36fd90829a0c58913b",
+      "activity_utc": "2026-08-05T09:15:12.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/sand-ai/MAGI-2-preview"
+    },
+    {
+      "type": "models",
+      "original": "inworld/voice-isolator",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "http": 200,
+      "canonical": "inworld/voice-isolator",
+      "revision": "9b0285b3fe8403aa8e2f1dbb2165a80a4294c970",
+      "activity_utc": "2026-11-14T02:14:37.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/inworld/voice-isolator"
+    },
+    {
+      "type": "spaces",
+      "original": "JCisHERE/wan2-2-i2v-v3",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/JCisHERE/wan2-2-i2v-v3",
+      "http": 200,
+      "canonical": "JCisHERE/wan2-2-i2v-v3",
+      "revision": "c3d3fe5a26a9dca5eb2230fe8caff35a08a2576c",
+      "activity_utc": "2026-08-28T19:02:47.000Z",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/JCisHERE/wan2-2-i2v-v3"
+    },
+    {
+      "type": "spaces",
+      "original": "mrfakename/voice-isolator",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/mrfakename/voice-isolator",
+      "http": 200,
+      "canonical": "mrfakename/voice-isolator",
+      "revision": "926bd967ba16b879b28a71082e5f0ae03aecd090",
+      "activity_utc": "2026-11-19T00:11:25.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/mrfakename/voice-isolator"
+    },
+    {
+      "type": "datasets",
+      "original": "datapointai/multilingual-tts-ad-human-preferences-270k",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/datapointai/multilingual-tts-ad-human-preferences-270k",
+      "http": 200,
+      "canonical": "datapointai/multilingual-tts-ad-human-preferences-270k",
+      "revision": "62bf9e22188bb94f6a9be10f357e1ac8a368e14f",
+      "activity_utc": "2026-11-23T23:58:30.000Z",
+      "license": "cc-by-4.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": "manual",
+      "evidence": "https://huggingface.co/api/datasets/datapointai/multilingual-tts-ad-human-preferences-270k"
+    },
+    {
+      "type": "datasets",
+      "original": "JaimeMaLangue/JML-fon-speech-v1",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/JaimeMaLangue/JML-fon-speech-v1",
+      "http": 200,
+      "canonical": "JaimeMaLangue/JML-fon-speech-v1",
+      "revision": "d713b13c06a24fb6c8e62d69f2b17cbefe1a8a5f",
+      "activity_utc": "2026-11-19T01:08:11.000Z",
+      "license": "cc-by-sa-4.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/JaimeMaLangue/JML-fon-speech-v1"
+    },
+    {
+      "type": "datasets",
+      "original": "Digitaluz/uzbek-language-corpus",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/Digitaluz/uzbek-language-corpus",
+      "http": 200,
+      "canonical": "Digitaluz/uzbek-language-corpus",
+      "revision": "69767c13e8b22eba7ac23ce1e99bb72a6e048cf0",
+      "activity_utc": "2026-11-24T04:04:42.000Z",
+      "license": "odc-by",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/Digitaluz/uzbek-language-corpus"
+    },
+    {
+      "type": "models",
+      "original": "Qwen/Qwen3.8-27B",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "http": 200,
+      "canonical": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "activity_utc": "2026-11-07T04:42:17.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/Qwen/Qwen3.8-27B"
+    },
+    {
+      "type": "models",
+      "original": "deepseek-ai/DeepSeek-R1",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+      "http": 200,
+      "canonical": "deepseek-ai/DeepSeek-R1",
+      "revision": "56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad",
+      "activity_utc": "2025-03-27T04:01:59.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-R1"
+    },
+    {
+      "type": "models",
+      "original": "moonshotai/Kimi-K3",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/moonshotai/Kimi-K3",
+      "http": 200,
+      "canonical": "moonshotai/Kimi-K3",
+      "revision": "c7945ea0e737dcaddd22c68ddb7639b1407c081c",
+      "activity_utc": "2026-11-24T08:03:25.000Z",
+      "license": "other",
+      "license_name": "kimi-k3",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/moonshotai/Kimi-K3"
+    },
+    {
+      "type": "models",
+      "original": "thinkingmachines/Inkling-2-Mini",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "http": 200,
+      "canonical": "thinkingmachines/Inkling-2-Mini",
+      "revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+      "activity_utc": "2026-11-24T18:23:36.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "type": "models",
+      "original": "unsloth/Inkling-2-Mini-GGUF",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "http": 200,
+      "canonical": "unsloth/Inkling-2-Mini-GGUF",
+      "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+      "activity_utc": "2026-11-23T16:29:50.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/unsloth/Inkling-2-Mini-GGUF"
+    },
+    {
+      "type": "models",
+      "original": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "http": 200,
+      "canonical": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "revision": "08c8d66f208fc48bb0d801cd5374e38fc691cfd3",
+      "activity_utc": "2026-11-29T02:53:56.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
+    },
+    {
+      "type": "models",
+      "original": "strata-engine/Inkling-2-Mini-Strata",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+      "http": 200,
+      "canonical": "strata-engine/Inkling-2-Mini-Strata",
+      "revision": "5623ceb47d7a01db827460ce1c23e7818a75661b",
+      "activity_utc": "2026-11-26T19:24:32.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/strata-engine/Inkling-2-Mini-Strata"
+    },
+    {
+      "type": "models",
+      "original": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "http": 200,
+      "canonical": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "revision": "f0da1097633dd7c2f5733e4077cff861be122245",
+      "activity_utc": "2026-11-26T21:53:17.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+    },
+    {
+      "type": "models",
+      "original": "harness-hub/Qwen3.8-27B-pi-adapted",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted",
+      "http": 200,
+      "canonical": "harness-hub/Qwen3.8-27B-pi-adapted",
+      "revision": "e2cfb6e6300c344aa9d5dca5201fd0a90ec114d7",
+      "activity_utc": "2026-11-27T13:38:26.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/harness-hub/Qwen3.8-27B-pi-adapted"
+    },
+    {
+      "type": "models",
+      "original": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+      "http": 200,
+      "canonical": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
+      "revision": "f886dfa7581169661d218f22fc83a186b78e385a",
+      "activity_utc": "2026-11-25T04:13:20.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/nari-labs/Qwen3.8-27B-NariQ-GGUF"
+    },
+    {
+      "type": "models",
+      "original": "tencent/Hy4-flash",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/tencent/Hy4-flash",
+      "http": 200,
+      "canonical": "tencent/Hy4-flash",
+      "revision": "1e3e4005da28b6ef7f53c1298b09c8e00bfc659e",
+      "activity_utc": "2026-11-26T07:45:12.000Z",
+      "license": "other",
+      "license_name": "tencent-hy-license",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/tencent/Hy4-flash"
+    },
+    {
+      "type": "models",
+      "original": "higurashi-ai/Haru-4B",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+      "http": 200,
+      "canonical": "higurashi-ai/Haru-4B",
+      "revision": "8d6e83bcd3701a76fc27a764965665da1df7da78",
+      "activity_utc": "2026-11-13T01:22:38.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/higurashi-ai/Haru-4B"
+    },
+    {
+      "type": "models",
+      "original": "sensenova/SenseNova-Loop-9B",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B",
+      "http": 200,
+      "canonical": "sensenova/SenseNova-Loop-9B",
+      "revision": "3cc220e9c14bd7a74813c1299765e22147b1a3d5",
+      "activity_utc": "2026-11-20T05:34:36.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/sensenova/SenseNova-Loop-9B"
+    },
+    {
+      "type": "models",
+      "original": "inclusionAI/Ling-3.2-air",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+      "http": 200,
+      "canonical": "inclusionAI/Ling-3.2-air",
+      "revision": "ff099487f6f57165e6fa9386ad61fddfafc78b76",
+      "activity_utc": "2026-11-24T08:31:31.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/inclusionAI/Ling-3.2-air"
+    },
+    {
+      "type": "models",
+      "original": "baidu/ERNIE-5.5-Flash-Preview",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "http": 200,
+      "canonical": "baidu/ERNIE-5.5-Flash-Preview",
+      "revision": "ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe",
+      "activity_utc": "2026-11-24T07:17:13.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/baidu/ERNIE-5.5-Flash-Preview"
+    },
+    {
+      "type": "models",
+      "original": "SulphurAI/Sulphur-3",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "http": 200,
+      "canonical": "SulphurAI/Sulphur-3",
+      "revision": "988224b9913740d60ee54b5a53c7a892467edc76",
+      "activity_utc": "2026-11-21T09:16:45.000Z",
+      "license": "other",
+      "license_name": "minimax-h3-community-license",
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/SulphurAI/Sulphur-3"
+    },
+    {
+      "type": "models",
+      "original": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "http": 200,
+      "canonical": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+      "activity_utc": "2026-11-24T21:12:50.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE.txt"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "type": "models",
+      "original": "inclusionAI/LingSante-3.1-flash",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+      "http": 200,
+      "canonical": "inclusionAI/LingSante-3.1-flash",
+      "revision": "9d92993a197c21d43e3866bccae22a44c3a8966f",
+      "activity_utc": "2026-11-23T09:55:51.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/inclusionAI/LingSante-3.1-flash"
+    },
+    {
+      "type": "models",
+      "original": "KRAFTON/Raon-1-mini",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+      "http": 200,
+      "canonical": "KRAFTON/Raon-1-mini",
+      "revision": "0e4f53b9a81dd0fac2da1cf0967a8a960b9f7e25",
+      "activity_utc": "2026-11-27T08:43:43.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/KRAFTON/Raon-1-mini"
+    },
+    {
+      "type": "models",
+      "original": "Aleph-Alpha/Kolibri-1.1",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1",
+      "http": 200,
+      "canonical": "Aleph-Alpha/Kolibri-1.1",
+      "revision": "bfc33150d363f55a86cd4f0f7f79711deb9e0361",
+      "activity_utc": "2026-11-24T10:51:37.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/Aleph-Alpha/Kolibri-1.1"
+    },
+    {
+      "type": "models",
+      "original": "ai-sage/GigaChat4-708B-A41B",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+      "http": 200,
+      "canonical": "ai-sage/GigaChat4-708B-A41B",
+      "revision": "57f5a39960c14d83c65a5d914aefe250a290bd20",
+      "activity_utc": "2026-11-27T12:49:19.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/ai-sage/GigaChat4-708B-A41B"
+    },
+    {
+      "type": "models",
+      "original": "ai-sage/GigaChat4-37B-A4B",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
+      "http": 200,
+      "canonical": "ai-sage/GigaChat4-37B-A4B",
+      "revision": "f39b9385f2cf78446d88ef035edf2481231c92c9",
+      "activity_utc": "2026-11-27T12:49:32.000Z",
+      "license": "other",
+      "license_name": "noncommercial-license-for-individuals-1.0",
+      "readme": true,
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/ai-sage/GigaChat4-37B-A4B"
+    },
+    {
+      "type": "models",
+      "original": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "http": 200,
+      "canonical": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "revision": "08c8657f02291e11b6f6b63e0e16014f8e748518",
+      "activity_utc": "2026-11-10T02:22:56.000Z",
+      "license": "mit",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "type": "spaces",
+      "original": "hugging-apps/Clairic",
+      "sources": [
+        "H",
+        "M"
+      ],
+      "url": "https://huggingface.co/spaces/hugging-apps/Clairic",
+      "http": 200,
+      "canonical": "hugging-apps/clairic",
+      "revision": "e3d4a23957d67461d44c13d6718645569e06067e",
+      "activity_utc": "2026-11-19T15:01:59.000Z",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/hugging-apps/Clairic"
+    },
+    {
+      "type": "spaces",
+      "original": "HuggingFaceSwarms/scaling-swarms",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms",
+      "http": 200,
+      "canonical": "HuggingFaceSwarms/scaling-swarms",
+      "revision": "d118a679f1cdeb689c188d85b617040f86f7de00",
+      "activity_utc": "2026-11-25T15:28:07.000Z",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/HuggingFaceSwarms/scaling-swarms"
+    },
+    {
+      "type": "spaces",
+      "original": "Lakonik/pi-H3",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+      "http": 200,
+      "canonical": "Lakonik/pi-H3",
+      "revision": "c8569fd3f0a2774b096c9c23437da3e5266dfaee",
+      "activity_utc": "2026-11-22T02:45:50.000Z",
+      "license": "other",
+      "license_name": "minimax-h3-community-license-agreement",
+      "readme": true,
+      "license_files": [
+        "LICENSE.md",
+        "NOTICE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/Lakonik/pi-H3"
+    },
+    {
+      "type": "spaces",
+      "original": "dlouapre/looped-transformers",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+      "http": 200,
+      "canonical": "dlouapre/looped-transformers",
+      "revision": "f30bca78e366a1d17f0a99464a93536ee5ab2b0e",
+      "activity_utc": "2026-11-25T13:01:44.000Z",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/dlouapre/looped-transformers"
+    },
+    {
+      "type": "spaces",
+      "original": "huggingface/moe-blogpost",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/huggingface/moe-blogpost",
+      "http": 200,
+      "canonical": "huggingface/moe-blogpost",
+      "revision": "ef70726e6f8b99d74298a16a4894340f288a58c2",
+      "activity_utc": "2026-11-05T18:07:55.000Z",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/huggingface/moe-blogpost"
+    },
+    {
+      "type": "datasets",
+      "original": "Vyber07/cyber-security",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/Vyber07/cyber-security",
+      "http": 200,
+      "canonical": "Vyber07/cyber-security",
+      "revision": "bc7a780571cb67d482250649ab573908b9557873",
+      "activity_utc": "2026-08-31T17:57:10.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE"
+      ],
+      "gated": "auto",
+      "evidence": "https://huggingface.co/api/datasets/Vyber07/cyber-security"
+    },
+    {
+      "type": "datasets",
+      "original": "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
+      "http": 200,
+      "canonical": "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
+      "revision": "3b7e0189bd96ec1d89d5a21f0b6ebe5fc5141cb6",
+      "activity_utc": "2026-11-26T14:13:28.000Z",
+      "license": [
+        "cc-by-sa-4.0",
+        "apache-2.0"
+      ],
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill"
+    },
+    {
+      "type": "datasets",
+      "original": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+      "http": 200,
+      "canonical": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+      "revision": "4904ca0c09044f447aff16e4f66b6f2f53c9f702",
+      "activity_utc": "2026-10-10T12:16:08.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x"
+    },
+    {
+      "type": "datasets",
+      "original": "HuggingFaceFW/fineweb",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+      "http": 200,
+      "canonical": "HuggingFaceFW/fineweb",
+      "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+      "activity_utc": "2025-07-11T20:16:53.000Z",
+      "license": "odc-by",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/HuggingFaceFW/fineweb"
+    },
+    {
+      "type": "datasets",
+      "original": "alphaXiv/AgentAlphaXiv",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/alphaXiv/AgentAlphaXiv",
+      "http": 200,
+      "canonical": "alphaXiv/AgentAlphaXiv",
+      "revision": "cc892aab131be3872283e1a778af663382315817",
+      "activity_utc": "2026-11-20T09:21:02.000Z",
+      "license": "cc-by-4.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/alphaXiv/AgentAlphaXiv"
+    },
+    {
+      "type": "datasets",
+      "original": "google/physical-engineerings-last-exam",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
+      "http": 200,
+      "canonical": "google/physical-engineerings-last-exam",
+      "revision": "9ca4de831267dd81750f958c6c6c58df6407104b",
+      "activity_utc": "2026-11-25T01:51:01.000Z",
+      "license": "cc-by-4.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": "auto",
+      "evidence": "https://huggingface.co/api/datasets/google/physical-engineerings-last-exam"
+    },
+    {
+      "type": "datasets",
+      "original": "inclusionAI/LingSante-MedGuard",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/datasets/inclusionAI/LingSante-MedGuard",
+      "http": 200,
+      "canonical": "inclusionAI/LingSante-MedGuard",
+      "revision": "2a27833f62b698d0000bb5ffe106cc54273238b2",
+      "activity_utc": "2026-11-24T09:30:49.000Z",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/inclusionAI/LingSante-MedGuard"
+    },
+    {
+      "type": "spaces",
+      "original": "open-llm-leaderboard/open_llm_leaderboard",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+      "http": 200,
+      "canonical": "open-llm-leaderboard/open_llm_leaderboard",
+      "revision": "0ca4edb66d48a3cc9ea8090bb09bd39d846ecc5d",
+      "activity_utc": "2026-05-27T08:54:50.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/open-llm-leaderboard/open_llm_leaderboard"
+    },
+    {
+      "type": "spaces",
+      "original": "joelniklaus/harness-leaderboard",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard",
+      "http": 200,
+      "canonical": "joelniklaus/harness-leaderboard",
+      "revision": "3eca6ef10de622694fa62aa90f4eb2d2e3dfc41d",
+      "activity_utc": "2026-11-30T17:02:58.000Z",
+      "license": "apache-2.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/joelniklaus/harness-leaderboard"
+    },
+    {
+      "type": "spaces",
+      "original": "agent-memory-leaderboard/leaderboard",
+      "sources": [
+        "H"
+      ],
+      "url": "https://huggingface.co/spaces/agent-memory-leaderboard/leaderboard",
+      "http": 200,
+      "canonical": "agent-memory-leaderboard/leaderboard",
+      "revision": "4564ba39def081c054b47066714700597aec0a62",
+      "activity_utc": "2026-11-20T09:51:41.000Z",
+      "license": null,
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/spaces/agent-memory-leaderboard/leaderboard"
+    },
+    {
+      "original": "timm/oxford-iiit-pet",
+      "type": "datasets",
+      "url": "https://huggingface.co/datasets/timm/oxford-iiit-pet",
+      "sources": [
+        "supplemental"
+      ],
+      "http": 200,
+      "canonical": "timm/oxford-iiit-pet",
+      "revision": "089695c834a7deb60505b7cc506672db1c31a6aa",
+      "activity_utc": "2024-01-07T18:10:47.000Z",
+      "license": "cc-by-sa-4.0",
+      "license_name": null,
+      "readme": true,
+      "license_files": [],
+      "gated": false,
+      "evidence": "https://huggingface.co/api/datasets/timm/oxford-iiit-pet"
+    }
+  ],
+  "discovery": [
+    {
+      "label": "FLUX.3 Image Klein Comfy",
+      "query": "https://huggingface.co/api/models?search=Klein&limit=8&author=black-forest-labs",
+      "candidates": [
+        "black-forest-labs/flux-3-image-klein-comfy",
+        "black-forest-labs/flux-3-image-klein",
+        "black-forest-labs/FLUX.2-klein-base-9b-fp8",
+        "black-forest-labs/FLUX.2-klein-9b-fp8",
+        "black-forest-labs/FLUX.2-klein-9B",
+        "black-forest-labs/FLUX.2-klein-4B",
+        "black-forest-labs/flux-3-image-klein-base",
+        "black-forest-labs/FLUX.2-klein-base-9B"
+      ]
+    },
+    {
+      "label": "GigaSpeech 3",
+      "query": "https://huggingface.co/api/datasets?search=GigaSpeech&limit=8&author=speechcolab",
+      "candidates": [
+        "speechcolab/gigaspeech3",
+        "speechcolab/gigaspeech2",
+        "speechcolab/GigaSpeechBench",
+        "speechcolab/gigaspeech",
+        "speechcolab/gigaspeech2-test",
+        "speechcolab/gigaspeech-test"
+      ]
+    },
+    {
+      "label": "BRIA RMBG 3.0",
+      "query": "https://huggingface.co/api/spaces?search=RMBG&limit=8",
+      "candidates": [
+        "briaai/BRIA-RMBG-3.0",
+        "kaitoKID11218/rm_bg",
+        "briaai/BRIA-RMBG-1.4",
+        "cocktailpeanut/BRIA-RMBG-1.4",
+        "Gyufyjk/BRIA-RMBG-1.4",
+        "xingt/BRIA-RMBG-1.4",
+        "akaaku/BRIA-RMBG-1.4-added-video",
+        "fantos/RMBG"
+      ]
+    },
+    {
+      "label": "Kandinsky ImageSR 2.0 Space",
+      "query": "https://huggingface.co/api/spaces?search=Kandinsky&limit=8",
+      "candidates": [
+        "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+        "kandinskylab/Kandinsky-6.0-VSR-Demo",
+        "hugging-apps/kandinsky-imagesr-2-prune-0",
+        "kandinskylab/Kandinsky-S2V-1.0-Demo",
+        "kandinskylab/Kandinsky-6.0-Pro-distill-5s",
+        "akhaliq/Kandinsky-ImageSR-2.0-Studio",
+        "AlexWortega/Kandinsky2.0",
+        "Sup3r/Kandinsky2.0"
+      ]
+    },
+    {
+      "label": "BFS Best Face Swap",
+      "query": "https://huggingface.co/api/spaces?search=BFS&limit=8",
+      "candidates": [
+        "hugging-apps/bfs-best-face-swap",
+        "Daya7624/BFSI_Large_v2_Adam_8Bit",
+        "bfsmith/SI649",
+        "bfsmith/SI649_ScientificVizProject",
+        "devr007/bfsdccasa",
+        "ositamiles/Maze_Solver_With_BFS",
+        "bfshi/VILA-HD-demo",
+        "bfsdx/st"
+      ]
+    },
+    {
+      "label": "Qwen 2.1 Turbo & Fast MOSS",
+      "query": "https://huggingface.co/api/spaces?search=MOSS&limit=8",
+      "candidates": [
+        "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+        "hugging-apps/juggernaut-moss-turbo",
+        "hide1/MOSS-Image-Character-Catalog",
+        "OpenMOSS-Team/MOSS-Image",
+        "hinablue/moss-image-asian-utopian",
+        "OpenMOSS-Team/MOSS-transcribe-diarize",
+        "OpenMOSS-Team/MOSS-TTS-Nano",
+        "OpenMOSS-Team/MOSS-SoundEffect-v2.0"
+      ]
+    },
+    {
+      "label": "PyBot",
+      "query": "https://huggingface.co/api/spaces?search=PyBot&limit=8",
+      "candidates": [
+        "HuggingFaceSwarms/PyBot",
+        "HuggingFaceSwarms/pybot-msgboard",
+        "lokeshwarans/pybot",
+        "Nishant81/Pybot",
+        "Sad44587/PyBotChat",
+        "Sad44587/PyBot",
+        "celiaduarte/PyBot",
+        "Shamsul82/pybot-chronicles-orange-code-whisperer"
+      ]
+    },
+    {
+      "label": "From Language Models to Agent Swarms",
+      "query": "https://huggingface.co/api/spaces?search=Agent+Swarms&limit=8",
+      "candidates": []
+    },
+    {
+      "label": "LTX 2.3 10Eros",
+      "query": "https://huggingface.co/api/spaces?search=10Eros&limit=8",
+      "candidates": [
+        "rdata92/LTX-2.3-10Eros",
+        "Quantumbraid/LTX-2.3-10Eros_I2V",
+        "Karaikalv/LTX-2.3-10Eros_I2V",
+        "snorinGirl/10eros-likeness-i2v",
+        "Lunael/LTX-2.3-10Eros",
+        "asdsadasdsadasdsadfsdfsdfdasd/LTX-2.3-10Eros",
+        "mcqjcbx/LTX-2.3-10Eros",
+        "zontos/LTX-2.3-10Eros"
+      ]
+    }
+  ],
+  "npm": [
+    {
+      "name": "@axe-core/playwright",
+      "version": "4.14.1",
+      "integrity_match": true,
+      "license": "MPL-2.0",
+      "repository": "git+https://github.com/dequelabs/axe-core-npm.git"
+    },
+    {
+      "name": "@cacheable/memory",
+      "version": "2.2.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/cacheable.git"
+    },
+    {
+      "name": "@cacheable/utils",
+      "version": "2.5.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/cacheable.git"
+    },
+    {
+      "name": "@electric-sql/pglite",
+      "version": "0.6.1",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/electric-sql/pglite.git"
+    },
+    {
+      "name": "@emnapi/runtime",
+      "version": "1.11.3",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/toyobayashi/emnapi.git"
+    },
+    {
+      "name": "@esbuild/aix-ppc64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/android-arm",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/android-arm64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/android-x64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/darwin-arm64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/darwin-x64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/freebsd-arm64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/freebsd-x64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/linux-arm",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/linux-arm64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/linux-ia32",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/linux-loong64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/linux-mips64el",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/linux-ppc64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/linux-riscv64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/linux-s390x",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/linux-x64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/netbsd-arm64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/netbsd-x64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/openbsd-arm64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/openbsd-x64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/openharmony-arm64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/sunos-x64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/win32-arm64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/win32-ia32",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@esbuild/win32-x64",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "@eslint-community/eslint-utils",
+      "version": "4.10.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/eslint-community/eslint-utils.git"
+    },
+    {
+      "name": "eslint-visitor-keys",
+      "version": "3.4.3",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/eslint/eslint-visitor-keys.git"
+    },
+    {
+      "name": "@eslint-community/regexpp",
+      "version": "4.12.4",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/eslint-community/regexpp.git"
+    },
+    {
+      "name": "@eslint/config-array",
+      "version": "0.23.7",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/eslint/rewrite.git"
+    },
+    {
+      "name": "@eslint/config-helpers",
+      "version": "0.7.0",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/eslint/rewrite.git"
+    },
+    {
+      "name": "@eslint/core",
+      "version": "1.2.1",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/eslint/rewrite.git"
+    },
+    {
+      "name": "@eslint/object-schema",
+      "version": "3.0.5",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/eslint/rewrite.git"
+    },
+    {
+      "name": "@eslint/plugin-kit",
+      "version": "0.7.3",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/eslint/rewrite.git"
+    },
+    {
+      "name": "@fastify/accept-negotiator",
+      "version": "2.1.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/accept-negotiator.git"
+    },
+    {
+      "name": "@fastify/ajv-compiler",
+      "version": "4.0.8",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/ajv-compiler.git"
+    },
+    {
+      "name": "@fastify/cookie",
+      "version": "11.1.5",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fastify-cookie.git"
+    },
+    {
+      "name": "@fastify/deepmerge",
+      "version": "3.2.4",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/deepmerge.git"
+    },
+    {
+      "name": "@fastify/error",
+      "version": "4.3.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fastify-error.git"
+    },
+    {
+      "name": "@fastify/fast-json-stringify-compiler",
+      "version": "5.2.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fast-json-stringify-compiler.git"
+    },
+    {
+      "name": "@fastify/forwarded",
+      "version": "3.1.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/forwarded.git"
+    },
+    {
+      "name": "@fastify/merge-json-schemas",
+      "version": "0.2.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/merge-json-schemas.git"
+    },
+    {
+      "name": "@fastify/proxy-addr",
+      "version": "5.1.3",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/proxy-addr.git"
+    },
+    {
+      "name": "@fastify/rate-limit",
+      "version": "11.3.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fastify-rate-limit.git"
+    },
+    {
+      "name": "@fastify/send",
+      "version": "4.2.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/send.git"
+    },
+    {
+      "name": "@fastify/static",
+      "version": "11.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fastify-static.git"
+    },
+    {
+      "name": "@humanfs/core",
+      "version": "0.19.2",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/humanwhocodes/humanfs.git"
+    },
+    {
+      "name": "@humanfs/node",
+      "version": "0.16.8",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/humanwhocodes/humanfs.git"
+    },
+    {
+      "name": "@humanfs/types",
+      "version": "0.15.0",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/humanwhocodes/humanfs.git"
+    },
+    {
+      "name": "@humanwhocodes/module-importer",
+      "version": "1.0.1",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/humanwhocodes/module-importer.git"
+    },
+    {
+      "name": "@humanwhocodes/retry",
+      "version": "0.4.3",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/humanwhocodes/retry.git"
+    },
+    {
+      "name": "@img/colour",
+      "version": "1.1.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/lovell/colour.git"
+    },
+    {
+      "name": "@img/sharp-darwin-arm64",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-darwin-x64",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-freebsd-wasm32",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-libvips-darwin-arm64",
+      "version": "1.3.5",
+      "integrity_match": true,
+      "license": "LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp-libvips.git"
+    },
+    {
+      "name": "@img/sharp-libvips-darwin-x64",
+      "version": "1.3.5",
+      "integrity_match": true,
+      "license": "LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp-libvips.git"
+    },
+    {
+      "name": "@img/sharp-libvips-linux-arm",
+      "version": "1.3.5",
+      "integrity_match": true,
+      "license": "LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp-libvips.git"
+    },
+    {
+      "name": "@img/sharp-libvips-linux-arm64",
+      "version": "1.3.5",
+      "integrity_match": true,
+      "license": "LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp-libvips.git"
+    },
+    {
+      "name": "@img/sharp-libvips-linux-ppc64",
+      "version": "1.3.5",
+      "integrity_match": true,
+      "license": "LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp-libvips.git"
+    },
+    {
+      "name": "@img/sharp-libvips-linux-riscv64",
+      "version": "1.3.5",
+      "integrity_match": true,
+      "license": "LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp-libvips.git"
+    },
+    {
+      "name": "@img/sharp-libvips-linux-s390x",
+      "version": "1.3.5",
+      "integrity_match": true,
+      "license": "LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp-libvips.git"
+    },
+    {
+      "name": "@img/sharp-libvips-linux-x64",
+      "version": "1.3.5",
+      "integrity_match": true,
+      "license": "LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp-libvips.git"
+    },
+    {
+      "name": "@img/sharp-libvips-linuxmusl-arm64",
+      "version": "1.3.5",
+      "integrity_match": true,
+      "license": "LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp-libvips.git"
+    },
+    {
+      "name": "@img/sharp-libvips-linuxmusl-x64",
+      "version": "1.3.5",
+      "integrity_match": true,
+      "license": "LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp-libvips.git"
+    },
+    {
+      "name": "@img/sharp-linux-arm",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-linux-arm64",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-linux-ppc64",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-linux-riscv64",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-linux-s390x",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-linux-x64",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-linuxmusl-arm64",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-linuxmusl-x64",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-wasm32",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0 AND LGPL-3.0-or-later AND MIT",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-webcontainers-wasm32",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-win32-arm64",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0 AND LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-win32-ia32",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0 AND LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@img/sharp-win32-x64",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0 AND LGPL-3.0-or-later",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "@isaacs/nonrecursive-glob-match",
+      "version": "1.1.0",
+      "integrity_match": true,
+      "license": "BlueOak-1.0.0",
+      "repository": null
+    },
+    {
+      "name": "@keyv/bigmap",
+      "version": "1.3.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/keyv.git"
+    },
+    {
+      "name": "@keyv/serialize",
+      "version": "1.1.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/keyv.git"
+    },
+    {
+      "name": "@lukeed/ms",
+      "version": "2.0.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/lukeed/ms.git"
+    },
+    {
+      "name": "@pinojs/redact",
+      "version": "0.4.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/pinojs/redact.git"
+    },
+    {
+      "name": "@types/esrecurse",
+      "version": "4.3.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+    },
+    {
+      "name": "@types/estree",
+      "version": "1.0.11",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+    },
+    {
+      "name": "@types/geojson",
+      "version": "7946.0.16",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+    },
+    {
+      "name": "@types/json-schema",
+      "version": "7.0.15",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+    },
+    {
+      "name": "@types/leaflet",
+      "version": "1.9.23",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+    },
+    {
+      "name": "@types/node",
+      "version": "26.6.11",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+    },
+    {
+      "name": "@types/pg",
+      "version": "8.23.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+    },
+    {
+      "name": "@typescript-eslint/eslint-plugin",
+      "version": "8.74.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
+    },
+    {
+      "name": "ignore",
+      "version": "7.0.17",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/kaelzhang/node-ignore.git"
+    },
+    {
+      "name": "@typescript-eslint/parser",
+      "version": "8.74.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
+    },
+    {
+      "name": "@typescript-eslint/project-service",
+      "version": "8.74.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
+    },
+    {
+      "name": "@typescript-eslint/scope-manager",
+      "version": "8.74.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
+    },
+    {
+      "name": "@typescript-eslint/tsconfig-utils",
+      "version": "8.74.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
+    },
+    {
+      "name": "@typescript-eslint/type-utils",
+      "version": "8.74.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
+    },
+    {
+      "name": "@typescript-eslint/types",
+      "version": "8.74.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
+    },
+    {
+      "name": "@typescript-eslint/typescript-estree",
+      "version": "8.74.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
+    },
+    {
+      "name": "@typescript-eslint/utils",
+      "version": "8.74.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
+    },
+    {
+      "name": "@typescript-eslint/visitor-keys",
+      "version": "8.74.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
+    },
+    {
+      "name": "abstract-logging",
+      "version": "2.0.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jsumners/abstract-logging.git"
+    },
+    {
+      "name": "acorn",
+      "version": "8.19.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/acornjs/acorn.git"
+    },
+    {
+      "name": "acorn-jsx",
+      "version": "5.3.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/acornjs/acorn-jsx.git"
+    },
+    {
+      "name": "ajv",
+      "version": "8.20.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/ajv-validator/ajv.git"
+    },
+    {
+      "name": "ajv-formats",
+      "version": "3.0.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/ajv-validator/ajv-formats.git"
+    },
+    {
+      "name": "fast-uri",
+      "version": "3.1.9",
+      "integrity_match": true,
+      "license": "BSD-3-Clause",
+      "repository": "git+https://github.com/fastify/fast-uri.git"
+    },
+    {
+      "name": "atomic-sleep",
+      "version": "1.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/davidmarkclements/atomic-sleep.git"
+    },
+    {
+      "name": "avvio",
+      "version": "9.3.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/avvio.git"
+    },
+    {
+      "name": "axe-core",
+      "version": "4.14.1",
+      "integrity_match": true,
+      "license": "MPL-2.0",
+      "repository": "https://github.com/dequelabs/axe-core.git"
+    },
+    {
+      "name": "balanced-match",
+      "version": "4.0.4",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/juliangruber/balanced-match.git"
+    },
+    {
+      "name": "brace-expansion",
+      "version": "5.1.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/juliangruber/brace-expansion.git"
+    },
+    {
+      "name": "cacheable",
+      "version": "2.5.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/cacheable.git"
+    },
+    {
+      "name": "content-disposition",
+      "version": "3.1.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jshttp/content-disposition.git"
+    },
+    {
+      "name": "cookie",
+      "version": "2.0.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jshttp/cookie.git"
+    },
+    {
+      "name": "cross-spawn",
+      "version": "7.1.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+ssh://git@github.com/moxystudio/node-cross-spawn.git"
+    },
+    {
+      "name": "debug",
+      "version": "4.4.3",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/debug-js/debug.git"
+    },
+    {
+      "name": "deep-is",
+      "version": "0.1.4",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+ssh://git@github.com/thlorenz/deep-is.git"
+    },
+    {
+      "name": "depd",
+      "version": "2.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/dougwilson/nodejs-depd.git"
+    },
+    {
+      "name": "dequal",
+      "version": "2.0.3",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/lukeed/dequal.git"
+    },
+    {
+      "name": "detect-libc",
+      "version": "2.1.2",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git://github.com/lovell/detect-libc.git"
+    },
+    {
+      "name": "esbuild",
+      "version": "0.28.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/evanw/esbuild.git"
+    },
+    {
+      "name": "escape-html",
+      "version": "1.0.3",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/component/escape-html"
+    },
+    {
+      "name": "escape-string-regexp",
+      "version": "4.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/sindresorhus/escape-string-regexp.git"
+    },
+    {
+      "name": "eslint",
+      "version": "10.16.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/eslint/eslint.git"
+    },
+    {
+      "name": "eslint-scope",
+      "version": "9.1.2",
+      "integrity_match": true,
+      "license": "BSD-2-Clause",
+      "repository": "git+https://github.com/eslint/js.git"
+    },
+    {
+      "name": "eslint-visitor-keys",
+      "version": "5.0.1",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/eslint/js.git"
+    },
+    {
+      "name": "ajv",
+      "version": "6.15.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/ajv-validator/ajv.git"
+    },
+    {
+      "name": "json-schema-traverse",
+      "version": "0.4.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/epoberezkin/json-schema-traverse.git"
+    },
+    {
+      "name": "espree",
+      "version": "11.2.0",
+      "integrity_match": true,
+      "license": "BSD-2-Clause",
+      "repository": "git+https://github.com/eslint/js.git"
+    },
+    {
+      "name": "esquery",
+      "version": "1.7.0",
+      "integrity_match": true,
+      "license": "BSD-3-Clause",
+      "repository": "git+https://github.com/estools/esquery.git"
+    },
+    {
+      "name": "esrecurse",
+      "version": "4.3.0",
+      "integrity_match": true,
+      "license": "BSD-2-Clause",
+      "repository": "git+https://github.com/estools/esrecurse.git"
+    },
+    {
+      "name": "estraverse",
+      "version": "5.3.0",
+      "integrity_match": true,
+      "license": "BSD-2-Clause",
+      "repository": "git+ssh://git@github.com/estools/estraverse.git"
+    },
+    {
+      "name": "esutils",
+      "version": "2.0.3",
+      "integrity_match": true,
+      "license": "BSD-2-Clause",
+      "repository": "git+ssh://git@github.com/estools/esutils.git"
+    },
+    {
+      "name": "fast-decode-uri-component",
+      "version": "1.0.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/delvedor/fast-decode-uri-component.git"
+    },
+    {
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/epoberezkin/fast-deep-equal.git"
+    },
+    {
+      "name": "fast-json-stable-stringify",
+      "version": "2.1.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/epoberezkin/fast-json-stable-stringify.git"
+    },
+    {
+      "name": "fast-json-stringify",
+      "version": "7.3.11",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fast-json-stringify.git"
+    },
+    {
+      "name": "fast-levenshtein",
+      "version": "2.0.6",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/hiddentao/fast-levenshtein.git"
+    },
+    {
+      "name": "fast-querystring",
+      "version": "1.1.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/anonrig/fast-querystring.git"
+    },
+    {
+      "name": "fast-uri",
+      "version": "4.2.4",
+      "integrity_match": true,
+      "license": "BSD-3-Clause",
+      "repository": "git+https://github.com/fastify/fast-uri.git"
+    },
+    {
+      "name": "fastify",
+      "version": "5.12.8",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fastify.git"
+    },
+    {
+      "name": "fastify-plugin",
+      "version": "6.0.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/fastify-plugin.git"
+    },
+    {
+      "name": "fastq",
+      "version": "1.20.3",
+      "integrity_match": true,
+      "license": "ISC",
+      "repository": "git+https://github.com/mcollina/fastq.git"
+    },
+    {
+      "name": "fdir",
+      "version": "6.5.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/thecodrr/fdir.git"
+    },
+    {
+      "name": "file-entry-cache",
+      "version": "11.1.5",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/cacheable.git"
+    },
+    {
+      "name": "find-my-way",
+      "version": "9.10.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/delvedor/find-my-way.git"
+    },
+    {
+      "name": "find-up",
+      "version": "5.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/sindresorhus/find-up.git"
+    },
+    {
+      "name": "flat-cache",
+      "version": "6.1.23",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/cacheable.git"
+    },
+    {
+      "name": "flatted",
+      "version": "3.4.4",
+      "integrity_match": true,
+      "license": "ISC",
+      "repository": "git+https://github.com/WebReflection/flatted.git"
+    },
+    {
+      "name": "glob",
+      "version": "14.0.7",
+      "integrity_match": true,
+      "license": "BlueOak-1.0.0",
+      "repository": "git+ssh://git@github.com/isaacs/node-glob.git"
+    },
+    {
+      "name": "glob-parent",
+      "version": "6.0.2",
+      "integrity_match": true,
+      "license": "ISC",
+      "repository": "git+https://github.com/gulpjs/glob-parent.git"
+    },
+    {
+      "name": "hashery",
+      "version": "1.5.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/hashery.git"
+    },
+    {
+      "name": "hookified",
+      "version": "1.15.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/hookified.git"
+    },
+    {
+      "name": "http-errors",
+      "version": "2.0.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jshttp/http-errors.git"
+    },
+    {
+      "name": "ignore",
+      "version": "5.3.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+ssh://git@github.com/kaelzhang/node-ignore.git"
+    },
+    {
+      "name": "imurmurhash",
+      "version": "0.1.4",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/jensyt/imurmurhash-js"
+    },
+    {
+      "name": "inherits",
+      "version": "2.0.4",
+      "integrity_match": true,
+      "license": "ISC",
+      "repository": "git://github.com/isaacs/inherits.git"
+    },
+    {
+      "name": "ip-address",
+      "version": "10.7.7",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/beaugunderson/ip-address.git"
+    },
+    {
+      "name": "ipaddr.js",
+      "version": "2.5.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/whitequark/ipaddr.js.git"
+    },
+    {
+      "name": "is-extglob",
+      "version": "2.1.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jonschlinkert/is-extglob.git"
+    },
+    {
+      "name": "is-glob",
+      "version": "4.0.3",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/micromatch/is-glob.git"
+    },
+    {
+      "name": "isexe",
+      "version": "2.0.0",
+      "integrity_match": true,
+      "license": "ISC",
+      "repository": "git+https://github.com/isaacs/isexe.git"
+    },
+    {
+      "name": "jose",
+      "version": "6.2.18",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/panva/jose.git"
+    },
+    {
+      "name": "json-schema-ref-resolver",
+      "version": "3.0.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/json-schema-ref-resolver.git"
+    },
+    {
+      "name": "json-schema-traverse",
+      "version": "1.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/epoberezkin/json-schema-traverse.git"
+    },
+    {
+      "name": "json-stable-stringify-without-jsonify",
+      "version": "1.0.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/samn/json-stable-stringify.git"
+    },
+    {
+      "name": "keyv",
+      "version": "5.6.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/keyv.git"
+    },
+    {
+      "name": "leaflet",
+      "version": "1.9.4",
+      "integrity_match": true,
+      "license": "BSD-2-Clause",
+      "repository": "git://github.com/Leaflet/Leaflet.git"
+    },
+    {
+      "name": "levn",
+      "version": "0.4.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/gkz/levn.git"
+    },
+    {
+      "name": "light-my-request",
+      "version": "6.8.1",
+      "integrity_match": true,
+      "license": "BSD-3-Clause",
+      "repository": "git+https://github.com/fastify/light-my-request.git"
+    },
+    {
+      "name": "locate-path",
+      "version": "6.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/sindresorhus/locate-path.git"
+    },
+    {
+      "name": "lru-cache",
+      "version": "11.5.4",
+      "integrity_match": true,
+      "license": "BlueOak-1.0.0",
+      "repository": "git+ssh://git@github.com/isaacs/node-lru-cache.git"
+    },
+    {
+      "name": "lucide-static",
+      "version": "1.84.0",
+      "integrity_match": true,
+      "license": "ISC",
+      "repository": "https://github.com/lucide-icons/lucide.git"
+    },
+    {
+      "name": "mime",
+      "version": "3.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/broofa/mime.git"
+    },
+    {
+      "name": "minimatch",
+      "version": "11.0.9",
+      "integrity_match": true,
+      "license": "BlueOak-1.0.0",
+      "repository": "git+ssh://git@github.com/isaacs/minimatch.git"
+    },
+    {
+      "name": "minipass",
+      "version": "7.1.3",
+      "integrity_match": true,
+      "license": "BlueOak-1.0.0",
+      "repository": "git+https://github.com/isaacs/minipass.git"
+    },
+    {
+      "name": "ms",
+      "version": "2.1.3",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/vercel/ms.git"
+    },
+    {
+      "name": "natural-compare",
+      "version": "1.4.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/litejs/natural-compare-lite.git"
+    },
+    {
+      "name": "oauth4webapi",
+      "version": "3.8.9",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/panva/oauth4webapi.git"
+    },
+    {
+      "name": "on-exit-leak-free",
+      "version": "2.1.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/mcollina/on-exit-or-gc.git"
+    },
+    {
+      "name": "openid-client",
+      "version": "6.9.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/panva/openid-client.git"
+    },
+    {
+      "name": "optionator",
+      "version": "0.9.4",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/gkz/optionator.git"
+    },
+    {
+      "name": "p-limit",
+      "version": "3.1.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/sindresorhus/p-limit.git"
+    },
+    {
+      "name": "p-locate",
+      "version": "5.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/sindresorhus/p-locate.git"
+    },
+    {
+      "name": "path-exists",
+      "version": "4.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/sindresorhus/path-exists.git"
+    },
+    {
+      "name": "path-key",
+      "version": "3.1.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/sindresorhus/path-key.git"
+    },
+    {
+      "name": "path-scurry",
+      "version": "3.0.3",
+      "integrity_match": true,
+      "license": "BlueOak-1.0.0",
+      "repository": "git+https://github.com/isaacs/path-scurry.git"
+    },
+    {
+      "name": "pg",
+      "version": "8.23.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/brianc/node-postgres.git"
+    },
+    {
+      "name": "pg-cloudflare",
+      "version": "1.4.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/brianc/node-postgres.git"
+    },
+    {
+      "name": "pg-connection-string",
+      "version": "2.14.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/brianc/node-postgres.git"
+    },
+    {
+      "name": "pg-int8",
+      "version": "1.0.1",
+      "integrity_match": true,
+      "license": "ISC",
+      "repository": "git+https://github.com/charmander/pg-int8.git"
+    },
+    {
+      "name": "pg-pool",
+      "version": "3.14.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/brianc/node-postgres.git"
+    },
+    {
+      "name": "pg-protocol",
+      "version": "1.16.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/brianc/node-postgres.git"
+    },
+    {
+      "name": "pg-types",
+      "version": "2.2.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/brianc/node-pg-types.git"
+    },
+    {
+      "name": "pgpass",
+      "version": "1.0.5",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/hoegaarden/pgpass.git"
+    },
+    {
+      "name": "picomatch",
+      "version": "4.0.7",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/micromatch/picomatch.git"
+    },
+    {
+      "name": "pino",
+      "version": "10.4.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/pinojs/pino.git"
+    },
+    {
+      "name": "pino-abstract-transport",
+      "version": "3.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/pinojs/pino-abstract-transport.git"
+    },
+    {
+      "name": "pino-std-serializers",
+      "version": "7.1.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+ssh://git@github.com/pinojs/pino-std-serializers.git"
+    },
+    {
+      "name": "playwright",
+      "version": "1.65.1",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/microsoft/playwright.git"
+    },
+    {
+      "name": "playwright-core",
+      "version": "1.65.1",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/microsoft/playwright.git"
+    },
+    {
+      "name": "postgres-array",
+      "version": "2.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/bendrucker/postgres-array.git"
+    },
+    {
+      "name": "postgres-bytea",
+      "version": "1.0.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/bendrucker/postgres-bytea.git"
+    },
+    {
+      "name": "postgres-date",
+      "version": "1.0.7",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/bendrucker/postgres-date.git"
+    },
+    {
+      "name": "postgres-interval",
+      "version": "1.2.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/bendrucker/postgres-interval.git"
+    },
+    {
+      "name": "prelude-ls",
+      "version": "1.2.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/gkz/prelude-ls.git"
+    },
+    {
+      "name": "process-warning",
+      "version": "5.1.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/process-warning.git"
+    },
+    {
+      "name": "punycode",
+      "version": "2.3.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/mathiasbynens/punycode.js.git"
+    },
+    {
+      "name": "qified",
+      "version": "0.10.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/qified.git"
+    },
+    {
+      "name": "hookified",
+      "version": "2.2.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jaredwray/hookified.git"
+    },
+    {
+      "name": "quick-format-unescaped",
+      "version": "4.0.4",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/davidmarkclements/quick-format.git"
+    },
+    {
+      "name": "real-require",
+      "version": "1.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/pinojs/real-require.git"
+    },
+    {
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/floatdrop/require-from-string.git"
+    },
+    {
+      "name": "ret",
+      "version": "0.5.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/fent/ret.js.git"
+    },
+    {
+      "name": "reusify",
+      "version": "1.1.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/mcollina/reusify.git"
+    },
+    {
+      "name": "rfdc",
+      "version": "1.4.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/davidmarkclements/rfdc.git"
+    },
+    {
+      "name": "safe-regex2",
+      "version": "5.1.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/fastify/safe-regex2.git"
+    },
+    {
+      "name": "safe-stable-stringify",
+      "version": "2.5.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/BridgeAR/safe-stable-stringify.git"
+    },
+    {
+      "name": "secure-json-parse",
+      "version": "4.1.1",
+      "integrity_match": true,
+      "license": "BSD-3-Clause",
+      "repository": "git+https://github.com/fastify/secure-json-parse.git"
+    },
+    {
+      "name": "semver",
+      "version": "7.8.6",
+      "integrity_match": true,
+      "license": "ISC",
+      "repository": "git+https://github.com/npm/node-semver.git"
+    },
+    {
+      "name": "set-cookie-parser",
+      "version": "3.2.3",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/nfriedly/set-cookie-parser.git"
+    },
+    {
+      "name": "setprototypeof",
+      "version": "1.2.0",
+      "integrity_match": true,
+      "license": "ISC",
+      "repository": "git+https://github.com/wesleytodd/setprototypeof.git"
+    },
+    {
+      "name": "sharp",
+      "version": "0.35.6",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/lovell/sharp.git"
+    },
+    {
+      "name": "shebang-command",
+      "version": "2.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/kevva/shebang-command.git"
+    },
+    {
+      "name": "shebang-regex",
+      "version": "3.0.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/sindresorhus/shebang-regex.git"
+    },
+    {
+      "name": "sonic-boom",
+      "version": "4.2.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/pinojs/sonic-boom.git"
+    },
+    {
+      "name": "split2",
+      "version": "4.2.0",
+      "integrity_match": true,
+      "license": "ISC",
+      "repository": "git+https://github.com/mcollina/split2.git"
+    },
+    {
+      "name": "statuses",
+      "version": "2.0.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jshttp/statuses.git"
+    },
+    {
+      "name": "thread-stream",
+      "version": "4.2.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/mcollina/thread-stream.git"
+    },
+    {
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/SuperchupuDev/tinyglobby.git"
+    },
+    {
+      "name": "toad-cache",
+      "version": "3.7.4",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/kibertoad/toad-cache.git"
+    },
+    {
+      "name": "toidentifier",
+      "version": "1.0.1",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/component/toidentifier.git"
+    },
+    {
+      "name": "ts-api-utils",
+      "version": "2.5.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/JoshuaKGoldberg/ts-api-utils.git"
+    },
+    {
+      "name": "tslib",
+      "version": "2.9.1",
+      "integrity_match": true,
+      "license": "0BSD",
+      "repository": "git+https://github.com/Microsoft/tslib.git"
+    },
+    {
+      "name": "type-check",
+      "version": "0.4.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/gkz/type-check.git"
+    },
+    {
+      "name": "typescript",
+      "version": "6.0.3",
+      "integrity_match": true,
+      "license": "Apache-2.0",
+      "repository": "git+https://github.com/microsoft/TypeScript.git"
+    },
+    {
+      "name": "typescript-eslint",
+      "version": "8.74.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
+    },
+    {
+      "name": "undici-types",
+      "version": "8.9.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/nodejs/undici.git"
+    },
+    {
+      "name": "uri-js",
+      "version": "4.4.1",
+      "integrity_match": true,
+      "license": "BSD-2-Clause",
+      "repository": "git+ssh://git@github.com/garycourt/uri-js.git"
+    },
+    {
+      "name": "which",
+      "version": "2.0.2",
+      "integrity_match": true,
+      "license": "ISC",
+      "repository": "git://github.com/isaacs/node-which.git"
+    },
+    {
+      "name": "word-wrap",
+      "version": "1.2.5",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/jonschlinkert/word-wrap.git"
+    },
+    {
+      "name": "xtend",
+      "version": "4.0.2",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git://github.com/Raynos/xtend.git"
+    },
+    {
+      "name": "yocto-queue",
+      "version": "0.1.0",
+      "integrity_match": true,
+      "license": "MIT",
+      "repository": "git+https://github.com/sindresorhus/yocto-queue.git"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+.env
+.env.*
+.data
+.test-data
+node_modules
+.git
+.vercel
+docs
+tests
+*.log

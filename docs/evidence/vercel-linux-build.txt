@@ -1,0 +1,1 @@
+PASS Linux x64 Node v24.23.0, Vercel CLI 68.0.0, packaged function, Sharp WebP and browser assets.

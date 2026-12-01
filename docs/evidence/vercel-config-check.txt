@@ -1,0 +1,1 @@
+PASS Production build prevents release when required OAuth or PostgreSQL settings are absent. Only missing variable names are reported.

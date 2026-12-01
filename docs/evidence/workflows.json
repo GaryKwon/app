@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "Diary write, filter, detail-to-edit modal and saved text",
+    "Album create/rename, photo upload, filtered gallery and image viewer",
+    "Schedule add/edit/complete/cancel and CSV through real UI",
+    "Calendar event creation, drill-down and confirmed deletion",
+    "Public pet, friend request/accept, guestbook and owner block across two browser contexts",
+    "Owner export and typed account deletion through settings"
+  ],
+  "errors": []
+}
