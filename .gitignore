@@ -8,3 +8,19 @@ static/build/
 *.log
 
 .vercel/
+
+# Local secrets and private credentials
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+service-account*.json
+serviceAccountKey*.json
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
