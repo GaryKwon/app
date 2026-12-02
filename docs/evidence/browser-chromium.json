@@ -2,15 +2,19 @@
   "engine": "chromium",
   "browser": "158.0.8127.88",
   "checks": [
+    "A demo visitor can open the nearby map without an account prompt",
     "Local-only onboarding, profile image, account and pet persisted via browser",
     "Vaccine UI, private certificate, next schedule and refresh",
     "Pet switch, isolated records and remembered selection",
     "Room coordinates survive save and reload",
+    "Private health labels, dated weight history and reversible vaccine filters",
     "Linked due date appears on its actual calendar day",
+    "Live server-side facility query displayed actual markers and list",
     "Permission allowed, synchronized marker/list and persisted favorite (fixture POI)",
     "Explicit regional lookup then POI search (fixture)",
     "Denied location offers manual fallback",
-    "20 viewport/view combinations and 19 requested captures",
+    "Mobile book index exposes all 11 sections and restores keyboard focus",
+    "30 viewport/view combinations and 19 requested captures",
     "30 SPA map creation/removal cycles, post-GC heap/listener samples",
     "Cold desktop lab navigation at 150ms latency and 1.6 Mbit/s",
     "Keyboard dialog focus and Escape return",
@@ -28,31 +32,31 @@
   "heap": [
     {
       "label": "before",
-      "Documents": 5,
-      "JSEventListeners": 19,
-      "Nodes": 1995,
-      "JSHeapUsedSize": 2176544
+      "Documents": 41,
+      "JSEventListeners": 21,
+      "Nodes": 14718,
+      "JSHeapUsedSize": 2216964
     },
     {
       "label": "after 10",
       "Documents": 3,
-      "JSEventListeners": 19,
-      "Nodes": 1293,
-      "JSHeapUsedSize": 3097252
+      "JSEventListeners": 21,
+      "Nodes": 1344,
+      "JSHeapUsedSize": 3110864
     },
     {
       "label": "after 20",
       "Documents": 3,
-      "JSEventListeners": 19,
-      "Nodes": 1293,
-      "JSHeapUsedSize": 3117756
+      "JSEventListeners": 21,
+      "Nodes": 1344,
+      "JSHeapUsedSize": 3132020
     },
     {
       "label": "after 30",
       "Documents": 3,
-      "JSEventListeners": 19,
-      "Nodes": 1293,
-      "JSHeapUsedSize": 3138844
+      "JSEventListeners": 21,
+      "Nodes": 1610,
+      "JSHeapUsedSize": 3152196
     }
   ],
   "screens": [
@@ -153,6 +157,56 @@
       "overflow": false
     },
     {
+      "viewport": "320x740",
+      "view": "home",
+      "overflow": false
+    },
+    {
+      "viewport": "320x740",
+      "view": "vaccine",
+      "overflow": false
+    },
+    {
+      "viewport": "320x740",
+      "view": "room",
+      "overflow": false
+    },
+    {
+      "viewport": "320x740",
+      "view": "places",
+      "overflow": false
+    },
+    {
+      "viewport": "320x740",
+      "view": "settings",
+      "overflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "view": "home",
+      "overflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "view": "vaccine",
+      "overflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "view": "room",
+      "overflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "view": "places",
+      "overflow": false
+    },
+    {
+      "viewport": "768x1024",
+      "view": "settings",
+      "overflow": false
+    },
+    {
       "viewport": "1440x900",
       "view": "home",
       "overflow": false
@@ -179,12 +233,14 @@
     }
   ],
   "timings": {
-    "navigationMs": 28.700000047683716,
-    "appTransfer": 44423,
+    "navigationMs": 44.40000009536743,
+    "firstContentfulPaintMs": 52,
+    "appTransfer": 46332,
     "slowCold": {
-      "navigationMs": 1005.5,
-      "firstContentfulPaintMs": 1012
+      "navigationMs": 1071.2000000476837,
+      "firstContentfulPaintMs": 1068
     }
   },
+  "livePOI": 10,
   "tileCount": 15
 }

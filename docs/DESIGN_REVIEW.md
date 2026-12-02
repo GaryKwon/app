@@ -1,4 +1,25 @@
-# 화면 전체 재검토 · 2026년 11월 30일
+# 미니홈피 디자인 검토
+
+## 2026년 12월 2일 개선
+
+데스크톱의 오른쪽 기록 면을 미니룸과 접종 메모로 구성했다. 모바일은 한 열로 읽으며 전체 메뉴에서 어느 면으로든 이동한다. 공개 미니홈피를 운영하는 보호자도 건강수첩과 접종수첩에서는 건강 기록의 실제 공개 범위를 확인할 수 있다.
+
+사용자가 지정한 열 개 프로젝트의 공개 원본 README, 기본 브랜치 커밋과 GitHub 라이선스 메타데이터를 확인했다. 아래 자료는 설계 참고용이다. 이번 변경으로 추가한 패키지, 서버 호출, 유료 도구는 없다.
+
+| 자료 | 적용 또는 검토 결과 | 검토한 원본 |
+| --- | --- | --- |
+| Hallmark | 미니홈피를 펼친 수첩으로 구성했다. 도트 방 옆에 접종 메모를 놓고, 메모에는 실제 일정과 자주 쓰는 동작만 담았다. | [MIT · 04977e1](https://github.com/Nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92) |
+| UI/UX Pro Max | 모바일 메뉴를 버튼 하나로 펼친다. 11개 항목을 두 열로 배치하고 현재 페이지, 키보드 포커스, 펼침 상태를 표시한다. | [MIT · 5b829a2](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/5b829a25718a9156c809403bc09d259ca87e89b7) |
+| Taste Skill | 첨부 화면에서 먼저 잡은 프로필·링·세로 책갈피의 비율을 유지하고 새 레이아웃을 실제 브라우저에서 비교했다. | [MIT · 952435f](https://github.com/Leonxlnx/taste-skill/tree/952435f63acece7d2fcb4b4d3c1786c1c43603e0) |
+| Scroll World | 화면의 주인공을 하나로 정하는 접근을 미니룸에 적용했다. 기록 입력과 지도 이동에 간섭하는 3D 카메라와 스크롤 제어는 제외했다. | [MIT · 71cc36d](https://github.com/oso95/scroll-world/tree/71cc36d3bb150248ae36a2c552f9cbf88802a79c) |
+| Jakub’s Skills | 탭과 버튼의 누름 상태, 날짜 숫자의 폭, 포커스 복귀, 동작 줄이기 설정을 점검했다. | [MIT · 672ae44](https://github.com/jakubkrehel/skills/tree/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578) |
+| Frontend Slides | 한 화면에서 먼저 읽을 정보에 집중하는 방식을 접종 메모에 적용했다. 월·일과 접종 이름의 크기를 나누고 상세 화면으로 연결했다. | [MIT · 9906a34](https://github.com/zarazhangrui/frontend-slides/tree/9906a34d640d2111f724544cbc50f7f130569ae1) |
+| Diagram Design | 건강수첩에 날짜와 단위가 있는 체중표를 만들었다. 측정값이 두 개 이상이면 수치 옆의 막대 길이로 최근 측정값을 비교한다. | [MIT · 8a6398c](https://github.com/cathrynlavery/diagram-design/tree/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6) |
+| Archify | 주변 탐색의 흐름을 위치 선택, 검색 조건, 지도와 결과 순으로 정리했다. 결과 목록의 번호가 지도 마커와 대응한다. | [Apache-2.0 · 3dccf81](https://github.com/tt-a1i/archify/tree/3dccf81688933b5a019b2487c806ccf2c54e840b) |
+| AI Website Cloner | 원본과 구현 화면을 비교하는 방법을 참고했다. 첨부된 이미지의 구성을 기준으로 기존 PetWorld의 에셋을 사용했다. | [MIT · 14085f8](https://github.com/JCodesMore/ai-website-cloner-template/tree/14085f8ba2a15b5e7f509c78dfc4017dbbfced6d) |
+| Google Stitch Skills | 여러 화면이 공유하는 종이색, 잉크색, 제목과 버튼의 역할을 CSS에서 통일했다. 외부 디자인 서비스는 연결하지 않았다. | [Apache-2.0 · 347cd50](https://github.com/google-labs-code/stitch-skills/tree/347cd50212b2a293fadb84f106f5f5b79fabf4d8) |
+
+## 2026년 11월 30일 이전 검토
 
 원본 미니홈피에서 가져온 기준은 좁은 프로필 면과 넓은 기록 면, 금속 링, 청록색 표지, 종이 밖 세로 탭, 창문과 가구가 있는 도트 방입니다. 사진은 테이프로 붙인 인화지처럼 배치했고, 일기와 건강 기록은 종이의 점선으로 행을 나눴습니다. 모바일에서는 책을 한 열로 접고 현재 페이지의 탭이 보이도록 가로 탭 위치를 조정합니다.
 

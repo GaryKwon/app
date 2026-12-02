@@ -128,6 +128,11 @@ try {
   await go("/");
   await snap("desktop-01-landing");
   await audit("home");
+  await p.locator('.note-actions a[href$="/places"]').click();
+  await act("openmap");
+  await wait(".leaflet-control-attribution");
+  assert.equal(await p.locator("dialog[open]").count(), 0);
+  check("A demo visitor can open the nearby map without an account prompt");
   await go("/login");
   await snap("desktop-02-login");
   await act("trial");
@@ -203,6 +208,11 @@ try {
         visibility: "public",
       },
     });
+  for (const [offset, value] of [[-9, 9.0], [-17, 8.8]]) {
+    await api("POST", apiBase + "/records", {
+      kind: "weight", title: "체중 측정", day: shift(offset), details: { value, unit: "kg" },
+    });
+  }
   await go("vaccine");
   await act("new:vaccine");
   await type("title", "가상 접종 기록");
@@ -253,6 +263,21 @@ try {
   check("Room coordinates survive save and reload");
   const petInfo = (await api("GET", apiBase)).pet;
   await api("PUT", apiBase, { ...petInfo, visibility: "public" });
+  await go("health");
+  assert.match(await p.locator(".folio").innerText(), /보호자만/);
+  await p.locator(".weight-summary summary").click();
+  const measurements = await p.locator(".weight-summary tbody tr").allTextContents();
+  assert.equal(measurements.length, 3);
+  assert.match(measurements[0], /9\.2 kg/);
+  assert.match(measurements[2], /8\.8 kg/);
+  await go("vaccine");
+  assert.match(await p.locator(".folio").innerText(), /보호자만/);
+  await act("duefilter:today");
+  assert.equal(await p.locator("#content .entry").count(), 0);
+  assert.equal(await p.locator("#filters select").inputValue(), "today");
+  await act("duefilter:today");
+  assert.equal(await p.locator("#content .entry").count(), 2);
+  check("Private health labels, dated weight history and reversible vaccine filters");
   for (const [v, file] of [
     ["home", "04-minihome"],
     ["diary", "05-diary"],
@@ -358,6 +383,8 @@ try {
     [1280, 800],
     [390, 844],
     [360, 800],
+    [320, 740],
+    [768, 1024],
     [1440, 900],
   ]) {
     await p.setViewportSize({ width: w, height: h });
@@ -371,6 +398,20 @@ try {
     }
   }
   await p.setViewportSize({ width: 390, height: 844 });
+  await go("home");
+  const menu = p.locator(".index-toggle");
+  await menu.click();
+  assert.equal(await p.locator("#book-index a:visible").count(), 11);
+  await p.keyboard.press("Tab");
+  await p.keyboard.press("Escape");
+  assert.equal(await menu.getAttribute("aria-expanded"), "false");
+  assert(await menu.evaluate((el) => el === document.activeElement));
+  await menu.click();
+  await p.locator('#book-index a[href$="/places"]').click();
+  await wait("#map");
+  assert.equal(await menu.getAttribute("aria-expanded"), "false");
+  await p.waitForFunction(() => document.activeElement?.tagName === "H1");
+  check("Mobile book index exposes all 11 sections and restores keyboard focus");
   for (const [v, file] of [
     ["home", "01-minihome"],
     ["vaccine", "02-vaccinations"],
@@ -396,8 +437,8 @@ try {
   await p.keyboard.press("Escape");
   check(
     engine === "chromium"
-      ? "20 viewport/view combinations and 19 requested captures"
-      : "20 viewport/view combinations",
+      ? "30 viewport/view combinations and 19 requested captures"
+      : "30 viewport/view combinations",
   );
   await p.setViewportSize({ width: 1440, height: 900 });
   await go("home");

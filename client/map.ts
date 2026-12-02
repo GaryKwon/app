@@ -17,10 +17,9 @@ export function explore(
     boarding: "호텔·보딩",
   };
   host.innerHTML =
-    '<p class="hint">시설 검색은 대략적인 위치를 설정된 Overpass 서버(기본 VK Maps)에, 지역 찾기는 입력한 지역명을 Nominatim에 전송합니다. 지도 타일을 열면 지도 영역과 IP가 타일 서버에 전달됩니다.</p><div class="toolbar">' +
+    '<section class="place-start"><h2>어디에서 찾을까요?</h2><p class="hint">현재 위치를 사용하거나 도시·지역명을 직접 입력하세요.</p><div class="place-origins">' +
     btn("내 주변 검색", "geo", "primary", "map-pin") +
-    btn("지도 열기", "openmap") +
-    '</div><form class="searchform">' +
+    '<form class="searchform">' +
     input(
       "city",
       "도시·지역명",
@@ -28,20 +27,22 @@ export function explore(
       "search",
       'required maxlength="100" placeholder="예: 서울 마포구"',
     ) +
-    '<button>지역 찾기</button></form><div class="choices"></div><div class="toolbar"><label>시설 <select id="category">' +
+    '<button>지역 찾기</button></form></div><div class="choices"></div>' +
+    '<details class="place-privacy"><summary>위치 정보가 전달되는 곳</summary><p>시설 검색 시 대략적인 위치를 Overpass 서버에, 지역 검색 시 입력한 지역명을 Nominatim에 보냅니다. 지도 타일 서버에는 지도 영역과 IP 주소가 전달됩니다.</p></details></section>' +
+    '<div class="toolbar"><label>시설 <select id="category">' +
     Object.entries(labels)
       .map(([k, v]) => '<option value="' + k + '">' + v + "</option>")
       .join("") +
     '</select></label><label>반경 <select id="radius">' +
     [1, 3, 5, 10]
-      .map(
-        (i) => "<option " + (i === 3 ? "selected" : "") + ">" + i + "</option>",
-      )
+      .map((i) => '<option value="' + i + '" ' + (i === 3 ? "selected" : "") + ">" + i + " km</option>")
       .join("") +
-    "</select> km</label>" +
+    "</select></label>" +
     btn("지도 중심 검색", "search") +
     btn("검색 취소", "abort") +
-    '</div><div id="map" aria-label="주변 시설 지도"><p>지도 열기 또는 내 주변 검색을 선택하세요.</p></div><p id="mapstatus" role="status"></p><div id="results"></div><h3>즐겨찾기</h3><div id="saved"></div><p class="hint">시설 정보가 누락될 수 있습니다. 동반 조건과 응급 진료 가능 여부는 방문 전 직접 확인하세요.</p>';
+    '</div><p id="mapstatus" role="status"></p><div id="map" aria-label="주변 시설 지도">' +
+    btn("지도 열기", "openmap", "", "map") +
+    '</div><div id="results"></div><h3>즐겨찾기</h3><div id="saved"></div><p class="hint">시설 정보가 누락될 수 있습니다. 동반 조건과 응급 진료 가능 여부는 방문 전 직접 확인하세요.</p>';
   let map: L.Map | undefined,
     layer: L.LayerGroup | undefined,
     controller: AbortController | undefined,
@@ -114,9 +115,9 @@ export function explore(
         places
           .map(
             (p, i) =>
-              '<article class="entry" id="place-' +
+              '<article class="place-result" id="place-' +
               i +
-              '"><h3>' +
+              '"><h3><span class="pin-number" aria-label="지도 번호 ' + (i + 1) + '">' + (i + 1) + '</span>' +
               h(p.name) +
               "</h3><p>직선 " +
               Number(p.km).toFixed(2) +
@@ -128,7 +129,7 @@ export function explore(
               h(p.hours || "영업시간 미확인") +
               " · 동반 조건 " +
               h(p.dog || "확인 필요") +
-              "</p>" +
+              '</p><div class="toolbar">' +
               btn("지도에서 보기", "center:" + i) +
               btn("즐겨찾기", "save:" + i) +
               ' <a href="https://www.openstreetmap.org/' +
@@ -139,7 +140,7 @@ export function explore(
                   h(p.web) +
                   '" target="_blank" rel="noopener">웹사이트</a>'
                 : "") +
-              "</article>",
+              "</div></article>",
           )
           .join("") ||
         empty(
@@ -168,6 +169,7 @@ export function explore(
     const a = (e.target as Element).closest<HTMLElement>("[data-act]")?.dataset
       .act;
     if (!a) return;
+    e.stopPropagation();
     try {
       if (a === "openmap") {
         init();
@@ -225,7 +227,7 @@ export function explore(
       if (a.startsWith("save:")) {
         const p = places[+a.split(":")[1]];
         const added = await save(p);
-        if (added) {
+        if (live && added) {
           favorites = [added, ...favorites.filter((f) => f.id !== added.id)];
           saved();
           toast("장소를 저장했습니다.");
@@ -234,6 +236,7 @@ export function explore(
       if (a.startsWith("remove:")) {
         const id = a.split(":")[1];
         await remove(id);
+        if (!live) return;
         favorites = favorites.filter((f) => f.id !== id);
         saved();
       }

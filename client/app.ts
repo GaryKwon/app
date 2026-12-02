@@ -76,9 +76,17 @@ const size = 10,
   auth = () => !!me.account;
 const url = (v: string) => (demo ? "/demo/" + v : "/app/" + pet.id + "/" + v);
 const nav = (v: string) => link(names[v], url(v), "", icons[v]);
-const goto = (path: string) => {
+const goto = (path: string, focusPage = false) => {
   history.pushState(null, "", path);
-  void boot();
+  void boot().then(() => {
+    if (!focusPage || location.pathname + location.search !== path) return;
+    const heading = main.querySelector<HTMLElement>("h1");
+    if (heading) {
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
+      window.scrollTo(0, 0);
+    }
+  });
 };
 const media = (r: Data) => photoUrl(r, true);
 const dateText = (d: string) => d?.replaceAll("-", ".") || "";
@@ -116,7 +124,7 @@ function protect(fn: () => void) {
   modal(
     "내 미니홈피에서 시작하기",
     '<p class="wide">지금 보고 있는 보리의 기록은 가상 예시입니다. 내 계정에서 반려동물을 등록하면 직접 기록하고 꾸밀 수 있어요.</p>' +
-      link("로그인 및 로컬 체험", "/login", "primary"),
+      link(auth() ? "내 미니홈피 열기" : "로그인", auth() ? "/app" : "/login", "primary"),
   );
 }
 function panel() {
@@ -186,6 +194,13 @@ function panel() {
     "</aside>"
   );
 }
+function pagePrivacy() {
+  if (demo) return "보리의 예시 기록";
+  if (view === "health" || view === "vaccine")
+    return icon("lock-keyhole") + " 보호자만 보는 건강 기록";
+  const visibility = ({ private: "나만 보기", public: "전체 공개", friends: "친구 공개" } as Data)[pet.visibility];
+  return icon(pet.visibility === "public" ? "earth" : "lock-keyhole") + " 미니홈피 · " + h(visibility);
+}
 function shell() {
   const n = [
     "home",
@@ -231,24 +246,14 @@ function shell() {
     ) +
     '</span></div><div class="book skin-' +
     h(pet.skin) +
-    '"><nav class="tabs" aria-label="미니홈피 메뉴">' +
+    '"><button type="button" class="index-toggle" aria-controls="book-index" aria-expanded="false">' +
+    '<span>' + icon(icons[view]) + h(names[view]) + '</span><span>전체 메뉴 ' + icon("chevron-down") + '</span></button>' +
+    '<nav class="tabs" id="book-index" aria-label="미니홈피 메뉴">' +
     tabs +
     '</nav><div class="pages">' +
     panel() +
     '<div class="spine" aria-hidden="true"><i></i><i></i><i></i><i></i></div><section class="paper"><div class="page-heading"><div><div class="folio">' +
-    (demo
-      ? "보리의 예시 기록"
-      : icon(pet.visibility === "public" ? "earth" : "lock-keyhole") +
-        " " +
-        h(
-          (
-            {
-              private: "나만 보기",
-              public: "전체 공개",
-              friends: "친구 공개",
-            } as Data
-          )[pet.visibility],
-        )) +
+    pagePrivacy() +
     "</div><h1>" +
     h(view === "home" ? pet.name + "의 미니홈피" : names[view]) +
     (view === "home"
@@ -257,10 +262,14 @@ function shell() {
     "</h1></div>" +
     (view === "home" ? btn("알림", "alerts", "iconbutton", "bell") : "") +
     '</div><div id="content"></div></section></div></div></div>';
-  const tabsEl = $<HTMLElement>(".tabs"),
-    current = tabsEl.querySelector<HTMLElement>("[aria-current]");
-  if (current && tabsEl.scrollWidth > tabsEl.clientWidth)
-    tabsEl.scrollLeft = current.offsetLeft - tabsEl.offsetLeft - 32;
+  const toggle = $<HTMLButtonElement>(".index-toggle");
+  toggle.onclick = () => toggle.setAttribute("aria-expanded", String(toggle.getAttribute("aria-expanded") !== "true"));
+  toggle.parentElement!.onkeydown = (event) => {
+    if (event.key === "Escape" && toggle.offsetWidth && toggle.getAttribute("aria-expanded") === "true") {
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.focus();
+    }
+  };
   const s = $<HTMLSelectElement>("#switch");
   if (s) s.onchange = () => void pickPet(s.value).catch(err=>toast(err.message));
 }
@@ -279,12 +288,20 @@ function photoCard(r: Data) {
     "</small></button>"
   );
 }
+function appointmentNote(next?: Data) {
+  if (!next) return '<a class="appointment" href="' + url("vaccine") + '">' +
+    icon("calendar-days") + '<span>첫 접종 일정 등록하기</span>' + icon("chevron-right") + '</a>';
+  const [, month, day] = next.due.split("-");
+  return '<a class="appointment" href="' + url("vaccine") + '"><time class="tearoff" datetime="' + h(next.due) +
+    '"><span>' + Number(month) + '월</span><b>' + Number(day) + '</b></time><span class="appointment-text"><strong>' +
+    h(next.title) + '</strong><small>' + h(dateText(next.due)) + ' · ' + dueText(next) + '</small></span></a>';
+}
 function home() {
   const next = data.schedules.find((s: Data) => s.state === "planned"),
     diary = rows("diary").slice(0, 3),
     photos = rows("photo").slice(0, 3);
   return (
-    '<div class="home-room">' +
+    '<div class="home-spread"><section class="home-room">' +
     mark("나의 미니룸", link("꾸미기", url("room"), "edit-chip", "palette")) +
     room(pet) +
     (pet.profile.status
@@ -294,26 +311,10 @@ function home() {
         h(pet.profile.status) +
         "</div>"
       : "") +
-    "</div>" +
-    (next
-      ? '<a class="notice" href="' +
-        url("vaccine") +
-        '"><span class="notice-icon">' +
-        icon("calendar-days") +
-        "</span><span><small>다가오는 일정</small><strong>" +
-        h(next.title) +
-        "</strong></span><b>" +
-        dueText(next) +
-        "</b>" +
-        icon("chevron-right") +
-        "</a>"
-      : '<a class="notice" href="' +
-        url("vaccine") +
-        '">' +
-        icon("calendar-days") +
-        " 접종 일정 기록하기 " +
-        icon("chevron-right") +
-        "</a>") +
+    '</section><section class="care-note"><h2>' + icon("calendar-days") + ' 접종 메모</h2>' +
+    appointmentNote(next) +
+    '<div class="note-actions">' + btn("일기 쓰기", "new:diary", "", "notebook-pen") +
+    link("주변 시설 찾기", url("places"), "", "map-pin") + "</div></section></div>" +
     '<div class="home-bottom"><section>' +
     mark("최근 사진", more("albums")) +
     '<div class="photos mini">' +
@@ -434,6 +435,21 @@ function paginate(list: any[], render: (v: any) => string, cls = "") {
       : "")
   );
 }
+function weightSummary(weights: Data[]) {
+  if (!weights.length) return "";
+  const latest = weights[0];
+  const peak = Math.max(...weights.map((r) => r.details.kg));
+  const measurements = weights.map((r) =>
+    '<tr><th scope="row">' + h(dateText(r.day)) + '</th><td><meter aria-hidden="true" min="0" max="' +
+    peak + '" value="' + r.details.kg + '"></meter>' + h(String(r.details.kg)) + ' kg</td></tr>'
+  ).join("");
+  return '<section class="weight-summary" aria-label="최근 체중"><div><h2>최근 체중</h2><strong>' +
+    h(String(latest.details.kg)) + ' <small>kg</small></strong><time datetime="' + h(latest.day) +
+    '">' + h(dateText(latest.day)) + '</time></div>' +
+    (weights.length > 1 ? '<details><summary>최근 측정값 ' + weights.length + '건 보기</summary>' +
+      '<table><thead><tr><th scope="col">측정일</th><th scope="col">체중</th></tr></thead><tbody>' +
+      measurements + '</tbody></table></details>' : '') + '</section>';
+}
 function renderView() {
   const c = $("#content");
   if (!c) return;
@@ -497,7 +513,7 @@ function renderView() {
   }
   if (view === "health") {
     const choices = ["weight", "visit", "medicine", "dose", "allergy"];
-    const weights = rows("weight").slice(0, 12).reverse();
+    const weights = rows("weight").slice(0, 12);
     c.innerHTML =
       '<div class="toolbar">' +
       select(
@@ -509,29 +525,7 @@ function renderView() {
       btn("기록 추가", "newhealth", "primary", "plus") +
       nav("vaccine") +
       "</div>" +
-      (weights.length
-        ? '<div class="weight-summary"><span>최근 체중</span><strong>' +
-          weights.at(-1).details.kg +
-          ' kg</strong><div class="bars" aria-label="최근 체중 추이">' +
-          weights
-            .map(
-              (r: Data) =>
-                '<i style="height:' +
-                Math.max(
-                  5,
-                  Math.round(
-                    (r.details.kg /
-                      Math.max(...weights.map((w: Data) => w.details.kg))) *
-                      56,
-                  ),
-                ) +
-                'px" title="' +
-                h(r.day + " " + r.details.kg + " kg") +
-                '"></i>',
-            )
-            .join("") +
-          "</div></div>"
-        : "") +
+      weightSummary(weights) +
       filterBar(choices.map((k) => [k, kindLabels[k]])) +
       paginate(
         data.records.filter(
@@ -564,17 +558,18 @@ function renderView() {
     c.innerHTML =
       '<div class="notice"><span class="notice-icon">' +
       icon("syringe") +
-      "</span><span><small>보호자가 입력한 접종 수첩</small><strong>" +
+      "</span><span><small>확인할 접종 일정</small>" +
       (planned.length
-        ? "다음 일정 · " + h(planned[0].title)
-        : "등록된 접종 일정이 없습니다.") +
-      '</strong></span></div><div class="stats">' +
+        ? "<strong>" + h(planned[0].title) + "</strong><small>" + h(dateText(planned[0].due)) + " · " + dueText(planned[0]) + "</small>"
+        : "<strong>등록된 접종 일정이 없습니다.</strong>") +
+      '</span></div><div class="stats" role="group" aria-label="접종 일정 필터">' +
       [
-        ["예정", planned.filter((s: Data) => s.due > now).length],
-        ["오늘", planned.filter((s: Data) => s.due === now).length],
-        ["기한 초과", planned.filter((s: Data) => s.due < now).length],
+        ["future", "예정", planned.filter((s: Data) => s.due > now).length],
+        ["today", "오늘", planned.filter((s: Data) => s.due === now).length],
+        ["overdue", "기한 초과", planned.filter((s: Data) => s.due < now).length],
       ]
-        .map(([k, v]) => "<span>" + k + " <b>" + v + "</b></span>")
+        .map(([key, label, count]) => '<button type="button" data-act="duefilter:' + key +
+          '" aria-pressed="' + (group === key) + '">' + label + ' <b>' + count + '</b></button>')
         .join("") +
       '</div><div class="toolbar">' +
       btn("기록 추가", "new:vaccine", "primary", "plus") +
@@ -952,7 +947,7 @@ function login() {
       : '<button class="primary" disabled>Google 로그인 · 설정 필요</button>') +
     (me.localTrial ? btn("로컬 체험 계정으로 시작", "trial") : "") +
     link("보리의 데모 미니홈피", "/demo/home", "plain") +
-    '<p class="hint">로컬 체험은 이 브라우저 전용이며 로그아웃 후 다시 연결할 수 없습니다. ' +
+    '<p class="hint">' + (me.localTrial ? "로컬 체험은 이 브라우저 전용이며 로그아웃 후 다시 연결할 수 없습니다. " : "") +
     link("개인정보 안내", "/privacy") +
     "</p></section></div>";
 }
@@ -1299,6 +1294,13 @@ async function action(act: string) {
   const rec = data.records.find((r: Data) => r.id === id),
     s = data.schedules.find((s: Data) => s.id === id);
   if (a === "retry") return boot();
+  if (a === "duefilter" && view === "vaccine") {
+    group = group === id ? "" : id;
+    page = 0;
+    renderView();
+    document.querySelector<HTMLButtonElement>('[data-act="duefilter:' + id + '"]')?.focus({ preventScroll: true });
+    return;
+  }
   if (a === "trial") {
     await api("/trial", "POST", {});
     goto("/app");
@@ -1680,7 +1682,7 @@ document.addEventListener("click", (e) => {
     /^\/(?:app|demo|login|p\/|privacy|terms|$)/.test(a.pathname)
   ) {
     e.preventDefault();
-    goto(a.pathname + a.search);
+    goto(a.pathname + a.search, true);
     return;
   }
   const b = el.closest<HTMLElement>("[data-act]");
