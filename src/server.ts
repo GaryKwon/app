@@ -1,6 +1,6 @@
 import Fastify from "fastify";
 import cookies from "@fastify/cookie";
-import files from "@fastify/static";
+import { readFile } from "node:fs/promises";
 import limit from "@fastify/rate-limit";
 import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
@@ -53,11 +53,16 @@ export async function makeApp(provider: typeof fetch = fetch) {
   registerStore(app);
   registerSocial(app);
   registerPlaces(app, provider);
-  await app.register(files, {
-    root: resolve("static"),
-    prefix: "/static/",
-    index: false,
-  });
+  // Vercel serves the static directory directly from its CDN.
+  if (!process.env.VERCEL) {
+    const { default: files } = await import("@fastify/static");
+    await app.register(files, {
+      root: resolve("static"),
+      prefix: "/static/",
+      index: false,
+    });
+  }
+  const shell = await readFile(resolve("static/index.html"), "utf8");
   app.get("/healthz", async () => ({ ok: true }));
   app.get("/robots.txt", async (r, reply) =>
     reply
@@ -71,7 +76,7 @@ export async function makeApp(provider: typeof fetch = fetch) {
       )
     )
       return reply.code(404).send({ message: "페이지를 찾을 수 없습니다." });
-    return reply.sendFile("index.html");
+    return reply.type("text/html; charset=utf-8").send(shell);
   });
   const cleanup = setInterval(() => void prune().catch(() => {}), 3600000);
   cleanup.unref();
